@@ -1,7 +1,8 @@
 name: publish
 on:
   push:
-    branches: [incoming]
+    branches: ['incoming-*']
+concurrency: { group: publish, cancel-in-progress: false }
 permissions:
   contents: write
 jobs:
@@ -9,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { ref: incoming }
+        with: { ref: "${{ github.ref_name }}" }
       - name: Create releases from incoming/<tag>/
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
@@ -25,10 +26,10 @@ jobs:
       - name: Publish manifests to main
         run: |
           set -e
-          cp manifests/*.json /tmp/ 
+          mkdir -p /tmp/m && cp manifests/*.json /tmp/m/
           git fetch origin main && git checkout -B main origin/main
-          cp /tmp/*.json .
+          cp /tmp/m/*.json .
           git add *.json
           git -c user.name=Matnix -c user.email=matnix@local commit -qm "Manifests $(date -u +%F)" || true
           git push origin main
-          git push origin --delete incoming
+          git push origin --delete "${{ github.ref_name }}"
