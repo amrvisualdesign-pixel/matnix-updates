@@ -1,0 +1,34 @@
+name: publish
+on:
+  push:
+    branches: [incoming]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: incoming }
+      - name: Create releases from incoming/<tag>/
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          set -e
+          for d in incoming/*/; do
+            tag=$(basename "$d")
+            title=$(cat "$d/TITLE" 2>/dev/null || echo "$tag")
+            gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+              gh release create "$tag" -R "$GITHUB_REPOSITORY" --target main --title "$title" --notes "Файлы обновления Matnix (без кода)."
+            files=$(find "$d" -type f ! -name TITLE)
+            [ -n "$files" ] && gh release upload "$tag" $files --clobber -R "$GITHUB_REPOSITORY"
+          done
+      - name: Publish manifests to main
+        run: |
+          set -e
+          cp manifests/*.json /tmp/ 
+          git fetch origin main && git checkout -B main origin/main
+          cp /tmp/*.json .
+          git add *.json
+          git -c user.name=Matnix -c user.email=matnix@local commit -qm "Manifests $(date -u +%F)" || true
+          git push origin main
+          git push origin --delete incoming
