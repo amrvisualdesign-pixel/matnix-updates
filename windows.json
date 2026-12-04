@@ -1,0 +1,2087 @@
+{
+"version": "3.0.27",
+"notes": [
+"Мелкие обновления: скачиваются только изменённые файлы, обычно 1–3 МБ вместо 70",
+"При запуске Matnix сам проверяет новую версию и предлагает обновиться",
+"Кнопка «Проверить обновления» в боковом меню"
+],
+"setup": {
+"url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/Matnix_Setup_v3.0.27.exe",
+"size": 70134106,
+"sha256": "8ccdd00a77a62caa9a81310525fa98a6113d947228a66c8e503a7bc6a2d28fff"
+},
+"files": [
+{
+"p": "Assets/done.wav",
+"h": "c4be6088e4d8aa2a9221f71bf68b117224a66d9920a355c1a8ba1ce181970351",
+"s": 62666,
+"z": 50755,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c4be6088e4d8aa2a9221f71bf68b117224a66d9920a355c1a8ba1ce181970351.gz"
+},
+{
+"p": "Assets/error.wav",
+"h": "42712b26dd0bf61e741c3c6871ab362220f1e795bb5cb572899e4f2cc8a71cfe",
+"s": 55610,
+"z": 44115,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/42712b26dd0bf61e741c3c6871ab362220f1e795bb5cb572899e4f2cc8a71cfe.gz"
+},
+{
+"p": "Assets/matnix.ico",
+"h": "284aed69214bebf7f5ab76beebf2daeb35ffc5ab0d3641213b3fdb4411b6d59b",
+"s": 19057,
+"z": 18602,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/284aed69214bebf7f5ab76beebf2daeb35ffc5ab0d3641213b3fdb4411b6d59b.gz"
+},
+{
+"p": "Assets/nllb_vocab.txt.gz",
+"h": "b513e2521c6a17652819212587d3a39cc7f4a8576d93dde71d5296c73ad38386",
+"s": 1332860,
+"z": 1333283,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b513e2521c6a17652819212587d3a39cc7f4a8576d93dde71d5296c73ad38386.gz"
+},
+{
+"p": "Assets/prompts.json",
+"h": "1561bc7d6a1e0850d65ea758cba88e6e68380f43bb77e7b4792362c4198b80a5",
+"s": 6281,
+"z": 2951,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/1561bc7d6a1e0850d65ea758cba88e6e68380f43bb77e7b4792362c4198b80a5.gz"
+},
+{
+"p": "Assets/tessdata/eng.traineddata",
+"h": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+"s": 4113088,
+"z": 1961173,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2.gz"
+},
+{
+"p": "Assets/tessdata/rus.traineddata",
+"h": "e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225",
+"s": 3861738,
+"z": 1591865,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225.gz"
+},
+{
+"p": "Assets/tessdata/tgk.traineddata",
+"h": "7b32ed1374649b9b44b9a20ed07f1e86c1e1004c3bd11ce182496a47a18cb321",
+"s": 2602685,
+"z": 1152187,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7b32ed1374649b9b44b9a20ed07f1e86c1e1004c3bd11ce182496a47a18cb321.gz"
+},
+{
+"p": "ru/Microsoft.VisualBasic.Forms.resources.dll",
+"h": "639d7669627a8723ad2794ed2970b0509186d35aeb56ae97e8c721ebbbd8c8a0",
+"s": 26448,
+"z": 12855,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/639d7669627a8723ad2794ed2970b0509186d35aeb56ae97e8c721ebbbd8c8a0.gz"
+},
+{
+"p": "ru/PresentationCore.resources.dll",
+"h": "f60c8519ef3097b618a97351ac8dd0d3efd7674eff71873139370a0a50d09ace",
+"s": 138576,
+"z": 44455,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f60c8519ef3097b618a97351ac8dd0d3efd7674eff71873139370a0a50d09ace.gz"
+},
+{
+"p": "ru/PresentationFramework.resources.dll",
+"h": "7f31f33982648ca058307892903e2f4b1b90471b302bb55ca9d520e5401dddb8",
+"s": 257320,
+"z": 73384,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7f31f33982648ca058307892903e2f4b1b90471b302bb55ca9d520e5401dddb8.gz"
+},
+{
+"p": "ru/PresentationUI.resources.dll",
+"h": "3b97f642e7a43627131748c0aefc7d2d28b69fc33517231d8a6c4795c28d061e",
+"s": 54096,
+"z": 19896,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3b97f642e7a43627131748c0aefc7d2d28b69fc33517231d8a6c4795c28d061e.gz"
+},
+{
+"p": "ru/ReachFramework.resources.dll",
+"h": "b3ccde536d788b4ecb82ff6d56726ca0ce203c95224c7ff5bfa69d4aced38e45",
+"s": 43816,
+"z": 16773,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b3ccde536d788b4ecb82ff6d56726ca0ce203c95224c7ff5bfa69d4aced38e45.gz"
+},
+{
+"p": "ru/System.Windows.Controls.Ribbon.resources.dll",
+"h": "a81a31669c0657ca2161e2b21bdf3f8e8a75ebbc1c51156589a7545eaecde375",
+"s": 19280,
+"z": 10562,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/a81a31669c0657ca2161e2b21bdf3f8e8a75ebbc1c51156589a7545eaecde375.gz"
+},
+{
+"p": "ru/System.Windows.Forms.Design.resources.dll",
+"h": "49e2831dd137b77221af0550174261568ac17540c062e5f2c0276a3d6f00c401",
+"s": 162600,
+"z": 46133,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/49e2831dd137b77221af0550174261568ac17540c062e5f2c0276a3d6f00c401.gz"
+},
+{
+"p": "ru/System.Windows.Forms.Primitives.resources.dll",
+"h": "806a66a60bb40975f6efc53d2f034f285952d27fc6e0ab3f86ae4088ccdcba41",
+"s": 16208,
+"z": 9578,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/806a66a60bb40975f6efc53d2f034f285952d27fc6e0ab3f86ae4088ccdcba41.gz"
+},
+{
+"p": "ru/System.Windows.Forms.resources.dll",
+"h": "4630283a182e23e0f77438ddf746adcc2301197a6b7a3bb8fc4a6fd33515ee39",
+"s": 476456,
+"z": 113548,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4630283a182e23e0f77438ddf746adcc2301197a6b7a3bb8fc4a6fd33515ee39.gz"
+},
+{
+"p": "ru/System.Windows.Input.Manipulations.resources.dll",
+"h": "37ed6e5bffce0e853f5cac2ef2d1db2ec70311ec7fc98ff7801a30cc8a1e67b0",
+"s": 16680,
+"z": 9717,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/37ed6e5bffce0e853f5cac2ef2d1db2ec70311ec7fc98ff7801a30cc8a1e67b0.gz"
+},
+{
+"p": "ru/System.Xaml.resources.dll",
+"h": "6b9b68c0e1e8354a5ca04acc701b26df0b47f243ca9aa69fd3f43943400700fe",
+"s": 84776,
+"z": 27418,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6b9b68c0e1e8354a5ca04acc701b26df0b47f243ca9aa69fd3f43943400700fe.gz"
+},
+{
+"p": "ru/UIAutomationClient.resources.dll",
+"h": "766a9ba24bc88c83c3bcd9c0663e56a9cc7fdfe150325eb14160b68a13282556",
+"s": 21288,
+"z": 11518,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/766a9ba24bc88c83c3bcd9c0663e56a9cc7fdfe150325eb14160b68a13282556.gz"
+},
+{
+"p": "ru/UIAutomationClientSideProviders.resources.dll",
+"h": "3983a4072e6ccd3f24fa982bc187abe8df84899926e5739a7fa023ac4fc80df9",
+"s": 21840,
+"z": 11615,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3983a4072e6ccd3f24fa982bc187abe8df84899926e5739a7fa023ac4fc80df9.gz"
+},
+{
+"p": "ru/UIAutomationProvider.resources.dll",
+"h": "c192e570501559f8a03fb0c5c1cf2ec4639000644db85c7a6a3af75cc4d0717a",
+"s": 15184,
+"z": 9130,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c192e570501559f8a03fb0c5c1cf2ec4639000644db85c7a6a3af75cc4d0717a.gz"
+},
+{
+"p": "ru/UIAutomationTypes.resources.dll",
+"h": "0704625def2c42b754a2a8ab053bb02675f08f8625bc7cfa69313b70d07160f7",
+"s": 18728,
+"z": 10302,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/0704625def2c42b754a2a8ab053bb02675f08f8625bc7cfa69313b70d07160f7.gz"
+},
+{
+"p": "ru/WindowsBase.resources.dll",
+"h": "aefa3bbb745759e1672e1f17490152571aabeb3d2a0242384c5697942ed3fedd",
+"s": 111400,
+"z": 35459,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/aefa3bbb745759e1672e1f17490152571aabeb3d2a0242384c5697942ed3fedd.gz"
+},
+{
+"p": "ru/WindowsFormsIntegration.resources.dll",
+"h": "332c4c532ad4ff0197222bf52724aa70a647640e56e7569e4697acef7c702540",
+"s": 16168,
+"z": 9629,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/332c4c532ad4ff0197222bf52724aa70a647640e56e7569e4697acef7c702540.gz"
+},
+{
+"p": "x64/leptonica-1.82.0.dll",
+"h": "dfcb3e6ed0b16bc55bfdbcf53543cfe42a354b87c3e35bd3a95eebf005d73e76",
+"s": 4168192,
+"z": 1750355,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/dfcb3e6ed0b16bc55bfdbcf53543cfe42a354b87c3e35bd3a95eebf005d73e76.gz"
+},
+{
+"p": "x64/msvcp140.dll",
+"h": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+"s": 652136,
+"z": 203720,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685.gz"
+},
+{
+"p": "x64/tesseract50.dll",
+"h": "de4d04ec75095374d98f5dd7a60d14d7e2e0f76589db693eccf7ae658be8cb2b",
+"s": 2788352,
+"z": 1287421,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/de4d04ec75095374d98f5dd7a60d14d7e2e0f76589db693eccf7ae658be8cb2b.gz"
+},
+{
+"p": "x64/vcruntime140_1.dll",
+"h": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+"s": 50544,
+"z": 26461,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63.gz"
+},
+{
+"p": "x64/vcruntime140.dll",
+"h": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+"s": 176488,
+"z": 82740,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0.gz"
+},
+{
+"p": "x86/leptonica-1.82.0.dll",
+"h": "1700330110ada8e4f07fb063915e60e2b585ad87d9b1948093945e4645b66d08",
+"s": 3379712,
+"z": 1391502,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/1700330110ada8e4f07fb063915e60e2b585ad87d9b1948093945e4645b66d08.gz"
+},
+{
+"p": "x86/tesseract50.dll",
+"h": "7f4873cdb78b9cd18c069eae434d38dd14e987531866463357cf51c016241820",
+"s": 2336768,
+"z": 1091560,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7f4873cdb78b9cd18c069eae434d38dd14e987531866463357cf51c016241820.gz"
+},
+{
+"p": "Accessibility.dll",
+"h": "4224fd1d02ab31b35bbcf95e71e1fe8a806044a168c043477dd40d734df62e7d",
+"s": 20776,
+"z": 11590,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4224fd1d02ab31b35bbcf95e71e1fe8a806044a168c043477dd40d734df62e7d.gz"
+},
+{
+"p": "clretwrc.dll",
+"h": "ecda3e4ea900ce80631a25f7833df92ac603cceb41993c5c11a5a3705234a77a",
+"s": 310568,
+"z": 67243,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ecda3e4ea900ce80631a25f7833df92ac603cceb41993c5c11a5a3705234a77a.gz"
+},
+{
+"p": "clrgc.dll",
+"h": "36997e297d704f48de0dcf321c72e319f07200bbed31906771a6f01016276b09",
+"s": 667944,
+"z": 324501,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/36997e297d704f48de0dcf321c72e319f07200bbed31906771a6f01016276b09.gz"
+},
+{
+"p": "clrjit.dll",
+"h": "96c827b2bb8181742a877706239d041b1b9f2938351ca328063052181b302fbc",
+"s": 1777960,
+"z": 963252,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/96c827b2bb8181742a877706239d041b1b9f2938351ca328063052181b302fbc.gz"
+},
+{
+"p": "coreclr.dll",
+"h": "f7e9ec0f5143e125b50b4d1f9b94be2314bcf35b85ff6d4faeffef3587c700ee",
+"s": 4995880,
+"z": 2473824,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f7e9ec0f5143e125b50b4d1f9b94be2314bcf35b85ff6d4faeffef3587c700ee.gz"
+},
+{
+"p": "createdump.exe",
+"h": "6f8b3dd4fd2dedd60868f948297f20318480331590a673986ca116bbfafe9c06",
+"s": 71512,
+"z": 34159,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6f8b3dd4fd2dedd60868f948297f20318480331590a673986ca116bbfafe9c06.gz"
+},
+{
+"p": "D3DCompiler_47_cor3.dll",
+"h": "a05f99734f7c4822fefc12b367af21fd0976ed6608752fb1e1e80b6ece7ecbbb",
+"s": 4741488,
+"z": 2143876,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/a05f99734f7c4822fefc12b367af21fd0976ed6608752fb1e1e80b6ece7ecbbb.gz"
+},
+{
+"p": "DirectWriteForwarder.dll",
+"h": "f22bae82a4f5b7650e24e72e782cfd1775807c4d6a44d456125cf7a1a3426470",
+"s": 526120,
+"z": 244837,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f22bae82a4f5b7650e24e72e782cfd1775807c4d6a44d456125cf7a1a3426470.gz"
+},
+{
+"p": "hostfxr.dll",
+"h": "ebeab9f4bbd35a009d3850752cb1373d01b848cfcbde6ae91d6dc4f95020e8d0",
+"s": 366376,
+"z": 167322,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ebeab9f4bbd35a009d3850752cb1373d01b848cfcbde6ae91d6dc4f95020e8d0.gz"
+},
+{
+"p": "hostpolicy.dll",
+"h": "ba2db74a7c484f3a4e389f690d9f264c8746578845daa789e100b397b063b7f0",
+"s": 406824,
+"z": 187198,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ba2db74a7c484f3a4e389f690d9f264c8746578845daa789e100b397b063b7f0.gz"
+},
+{
+"p": "Matnix.deps.json",
+"h": "618d38ec5724708d289b230d1b194bfb7a42f224a285fda307f8ead376e1b7c0",
+"s": 42157,
+"z": 3654,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/618d38ec5724708d289b230d1b194bfb7a42f224a285fda307f8ead376e1b7c0.gz"
+},
+{
+"p": "Matnix.dll",
+"h": "aafb44a5398bdaf8d436285918608a6c4c3e2a88a93dd4870f1d6655f8cb8385",
+"s": 370688,
+"z": 165513,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/aafb44a5398bdaf8d436285918608a6c4c3e2a88a93dd4870f1d6655f8cb8385.gz"
+},
+{
+"p": "Matnix.exe",
+"h": "2851adb77370a8ae03e83650279505c35cca537cd512f3307a82d45a43155405",
+"s": 171520,
+"z": 85659,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2851adb77370a8ae03e83650279505c35cca537cd512f3307a82d45a43155405.gz"
+},
+{
+"p": "Matnix.pdb",
+"h": "5a41b463be051fe7dab04170ce7e1a8cf888f0cd9d8254850336b49ca936ab01",
+"s": 120868,
+"z": 74260,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5a41b463be051fe7dab04170ce7e1a8cf888f0cd9d8254850336b49ca936ab01.gz"
+},
+{
+"p": "Matnix.runtimeconfig.json",
+"h": "a274b27a01179559fcfeea2bc237d45f270080b304f3f27940dc8d4d973f8b0c",
+"s": 439,
+"z": 262,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/a274b27a01179559fcfeea2bc237d45f270080b304f3f27940dc8d4d973f8b0c.gz"
+},
+{
+"p": "Microsoft.CSharp.dll",
+"h": "6447482369dd392e2dcd615422c058ef3e82561c4f9027b84af3b530f492be4f",
+"s": 1005392,
+"z": 487867,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6447482369dd392e2dcd615422c058ef3e82561c4f9027b84af3b530f492be4f.gz"
+},
+{
+"p": "Microsoft.DiaSymReader.Native.amd64.dll",
+"h": "ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b",
+"s": 2387256,
+"z": 1065396,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ad3e85687b8d2d2eb09d1f097fdf7095372dbb044db5b64179f2d4b8024fed2b.gz"
+},
+{
+"p": "Microsoft.ML.OnnxRuntime.dll",
+"h": "e05bc3af19364b5cb8da143a3e0f295e1a277f035db52df6aa3fda3ce4202158",
+"s": 253792,
+"z": 98346,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e05bc3af19364b5cb8da143a3e0f295e1a277f035db52df6aa3fda3ce4202158.gz"
+},
+{
+"p": "Microsoft.Toolkit.Uwp.Notifications.dll",
+"h": "e6676557727bc03cf7bceb1cb7b46ec4623ed7eb57813e8f04785bcd9d868b05",
+"s": 163472,
+"z": 70091,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e6676557727bc03cf7bceb1cb7b46ec4623ed7eb57813e8f04785bcd9d868b05.gz"
+},
+{
+"p": "Microsoft.VisualBasic.Core.dll",
+"h": "e1378c0391f255f1e7c18b8053deeb71f2e3833f2469a1975e073f58d24d2d56",
+"s": 1247016,
+"z": 592562,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e1378c0391f255f1e7c18b8053deeb71f2e3833f2469a1975e073f58d24d2d56.gz"
+},
+{
+"p": "Microsoft.VisualBasic.dll",
+"h": "e873e1f0068d8f850c3b63a09ed2a149e879784be062617911469f047b4a4ee4",
+"s": 18728,
+"z": 10548,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e873e1f0068d8f850c3b63a09ed2a149e879784be062617911469f047b4a4ee4.gz"
+},
+{
+"p": "Microsoft.VisualBasic.Forms.dll",
+"h": "1d44a188208babffe22901bb6bfddfdb8cea12bbd87145165acd71a7fde90264",
+"s": 247592,
+"z": 111689,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/1d44a188208babffe22901bb6bfddfdb8cea12bbd87145165acd71a7fde90264.gz"
+},
+{
+"p": "Microsoft.Win32.Primitives.dll",
+"h": "f8ec168c83d14b6fb14c93ef51bae5911a555ce08412bb39cfb3a6322fbd1a54",
+"s": 15184,
+"z": 9286,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f8ec168c83d14b6fb14c93ef51bae5911a555ce08412bb39cfb3a6322fbd1a54.gz"
+},
+{
+"p": "Microsoft.Win32.Registry.AccessControl.dll",
+"h": "e176b23c9f937d3f162d8facf1f77c2fcd123256e1281037aad2c7c16c9518fa",
+"s": 34600,
+"z": 12285,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e176b23c9f937d3f162d8facf1f77c2fcd123256e1281037aad2c7c16c9518fa.gz"
+},
+{
+"p": "Microsoft.Win32.Registry.dll",
+"h": "eb1ec668afae517eb7a91effa2a8f0fb3a5a0ac38d4921d1d2a8d86f38074ecf",
+"s": 120656,
+"z": 53703,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/eb1ec668afae517eb7a91effa2a8f0fb3a5a0ac38d4921d1d2a8d86f38074ecf.gz"
+},
+{
+"p": "Microsoft.Win32.SystemEvents.dll",
+"h": "60d0adf010d6cc3e3cffc4b8c4de6b45e5b5a4ed4f8b5d85bae7366db44e1102",
+"s": 96080,
+"z": 45373,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/60d0adf010d6cc3e3cffc4b8c4de6b45e5b5a4ed4f8b5d85bae7366db44e1102.gz"
+},
+{
+"p": "Microsoft.Windows.SDK.NET.dll",
+"h": "0ec371d93798852e36461c8adddbeadce0f963a04752f0b64e54fe19c1c834a7",
+"s": 24877600,
+"z": 6134113,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/0ec371d93798852e36461c8adddbeadce0f963a04752f0b64e54fe19c1c834a7.gz"
+},
+{
+"p": "mscordaccore_amd64_amd64_8.0.3426.52217.dll",
+"h": "325f2075997cb7126b3fa3e66fee1c597421b8bd50350d48702fbf9dbc82c04f",
+"s": 1348992,
+"z": 581729,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/325f2075997cb7126b3fa3e66fee1c597421b8bd50350d48702fbf9dbc82c04f.gz"
+},
+{
+"p": "mscordaccore.dll",
+"h": "325f2075997cb7126b3fa3e66fee1c597421b8bd50350d48702fbf9dbc82c04f",
+"s": 1348992,
+"z": 581729,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/325f2075997cb7126b3fa3e66fee1c597421b8bd50350d48702fbf9dbc82c04f.gz"
+},
+{
+"p": "mscordbi.dll",
+"h": "da6211db76faadeb73957d9513752007fc935ae1d4ddc9182c5fc275ba052585",
+"s": 1233792,
+"z": 513504,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/da6211db76faadeb73957d9513752007fc935ae1d4ddc9182c5fc275ba052585.gz"
+},
+{
+"p": "mscorlib.dll",
+"h": "b12f96539acba26ca514bfbc01a9202cf7f23ae3efeff09e3cde14f78efeac17",
+"s": 59216,
+"z": 22247,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b12f96539acba26ca514bfbc01a9202cf7f23ae3efeff09e3cde14f78efeac17.gz"
+},
+{
+"p": "mscorrc.dll",
+"h": "7f93f5e3aef5f5c94e05158d21cae12dca6164176de113776d926de55ad3cceb",
+"s": 136488,
+"z": 30801,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7f93f5e3aef5f5c94e05158d21cae12dca6164176de113776d926de55ad3cceb.gz"
+},
+{
+"p": "msquic.dll",
+"h": "d363de7b6b08b3c68f0bc87ae74843cb152067a9ea589a265631895f41a0ca45",
+"s": 540480,
+"z": 262664,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d363de7b6b08b3c68f0bc87ae74843cb152067a9ea589a265631895f41a0ca45.gz"
+},
+{
+"p": "msvcp140.dll",
+"h": "59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685",
+"s": 652136,
+"z": 203720,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/59d325227321d52b9a523ea401ce6787a5d59f78229a0ff3a6f124e5d3445685.gz"
+},
+{
+"p": "netstandard.dll",
+"h": "66ef0365ad96ebfd481ef4ae0dee23c1bc6114fe5d30556cd408b8f557181fc2",
+"s": 100648,
+"z": 33025,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/66ef0365ad96ebfd481ef4ae0dee23c1bc6114fe5d30556cd408b8f557181fc2.gz"
+},
+{
+"p": "onnxruntime_providers_azure.lib",
+"h": "e613e7bac11411f810d7dae2932387719402cf91ef16ba66c30351f9dafe90f8",
+"s": 21922042,
+"z": 5444506,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e613e7bac11411f810d7dae2932387719402cf91ef16ba66c30351f9dafe90f8.gz"
+},
+{
+"p": "onnxruntime_providers_shared.dll",
+"h": "6caf57ac07c9cf72fb4e73c5bb0fe156f02dd60bbbd7385530c9a5654f10f950",
+"s": 21816,
+"z": 12462,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6caf57ac07c9cf72fb4e73c5bb0fe156f02dd60bbbd7385530c9a5654f10f950.gz"
+},
+{
+"p": "onnxruntime_providers_shared.lib",
+"h": "f8c868518a86836b468ba1da145353c4775be0fc440a38da252c9e09540f9e00",
+"s": 2314,
+"z": 585,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f8c868518a86836b468ba1da145353c4775be0fc440a38da252c9e09540f9e00.gz"
+},
+{
+"p": "onnxruntime.dll",
+"h": "348c3d29d6995eee37e3451825eaddb7ea7400be3afda6ca2286b12bc775f042",
+"s": 20602168,
+"z": 7158179,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/348c3d29d6995eee37e3451825eaddb7ea7400be3afda6ca2286b12bc775f042.gz"
+},
+{
+"p": "onnxruntime.lib",
+"h": "3bb2e100e5b0ca0c660997ab6ae1670ff3ddf51a30182f6c1f43a57fe4fde55d",
+"s": 2124,
+"z": 596,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3bb2e100e5b0ca0c660997ab6ae1670ff3ddf51a30182f6c1f43a57fe4fde55d.gz"
+},
+{
+"p": "PenImc_cor3.dll",
+"h": "0777bbbc27643525e3bc8242c4f8031d1cc188e0d6caa277fa73169cedabd6ff",
+"s": 158032,
+"z": 74185,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/0777bbbc27643525e3bc8242c4f8031d1cc188e0d6caa277fa73169cedabd6ff.gz"
+},
+{
+"p": "PresentationCore.dll",
+"h": "cc1664768c1852d209f7c1121285c5bcc94262f9e60e38860d0143f8e28c0d11",
+"s": 8562472,
+"z": 3607477,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/cc1664768c1852d209f7c1121285c5bcc94262f9e60e38860d0143f8e28c0d11.gz"
+},
+{
+"p": "PresentationFramework-SystemCore.dll",
+"h": "ab680095e7bd1ef4cb7e53eaa673073c83cac35d8fb1c8b15db90e5f555ed945",
+"s": 38696,
+"z": 15971,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ab680095e7bd1ef4cb7e53eaa673073c83cac35d8fb1c8b15db90e5f555ed945.gz"
+},
+{
+"p": "PresentationFramework-SystemData.dll",
+"h": "29f93d6d8e514fd58a7837599abb98dbbebbabc917eb342a3f6671556ca4948e",
+"s": 34640,
+"z": 13952,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/29f93d6d8e514fd58a7837599abb98dbbebbabc917eb342a3f6671556ca4948e.gz"
+},
+{
+"p": "PresentationFramework-SystemDrawing.dll",
+"h": "884350c7af66bf77ba4fbcabc60f31eb4715a0180a2ca651aee2827bff32ed3b",
+"s": 34600,
+"z": 13268,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/884350c7af66bf77ba4fbcabc60f31eb4715a0180a2ca651aee2827bff32ed3b.gz"
+},
+{
+"p": "PresentationFramework-SystemXml.dll",
+"h": "fb11b70be6dc0b4de54da1ff857cead7eade07cd20fa64b5f075d81af3f89fa6",
+"s": 34600,
+"z": 14122,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/fb11b70be6dc0b4de54da1ff857cead7eade07cd20fa64b5f075d81af3f89fa6.gz"
+},
+{
+"p": "PresentationFramework-SystemXmlLinq.dll",
+"h": "455aac2b917e3bfc9e3aa767a3a8f233f3492cf25c449258064834f4ce6ed13c",
+"s": 30504,
+"z": 11055,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/455aac2b917e3bfc9e3aa767a3a8f233f3492cf25c449258064834f4ce6ed13c.gz"
+},
+{
+"p": "PresentationFramework.Aero.dll",
+"h": "5bd012ad3e8231ab36eca3fa7a71d170a4f36a3f8abc4367df92d2bcb72b580f",
+"s": 444240,
+"z": 148694,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5bd012ad3e8231ab36eca3fa7a71d170a4f36a3f8abc4367df92d2bcb72b580f.gz"
+},
+{
+"p": "PresentationFramework.Aero2.dll",
+"h": "c32a3fb9e2336eae7dc6286785530eb37d7df295f56b7092adcdc6661048a8a2",
+"s": 448296,
+"z": 150748,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c32a3fb9e2336eae7dc6286785530eb37d7df295f56b7092adcdc6661048a8a2.gz"
+},
+{
+"p": "PresentationFramework.AeroLite.dll",
+"h": "62963d3925fbb2c2df931e80e240bda7fe58a0d92c84ab72317fe3c60e868d84",
+"s": 239440,
+"z": 77061,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/62963d3925fbb2c2df931e80e240bda7fe58a0d92c84ab72317fe3c60e868d84.gz"
+},
+{
+"p": "PresentationFramework.Classic.dll",
+"h": "e95a5a07c1ae1638f1844419312676002314a0fde17293859910e6c13103b209",
+"s": 272208,
+"z": 92061,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e95a5a07c1ae1638f1844419312676002314a0fde17293859910e6c13103b209.gz"
+},
+{
+"p": "PresentationFramework.dll",
+"h": "907944bee4f575660df96c534eeb727faf2ec371a82240760100f943eee122cf",
+"s": 16135976,
+"z": 7080799,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/907944bee4f575660df96c534eeb727faf2ec371a82240760100f943eee122cf.gz"
+},
+{
+"p": "PresentationFramework.Luna.dll",
+"h": "fe5e109e4ad52b36a1be8f5f3de2ccf95a0f90fc108318e9249ce56d54a99939",
+"s": 669480,
+"z": 191383,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/fe5e109e4ad52b36a1be8f5f3de2ccf95a0f90fc108318e9249ce56d54a99939.gz"
+},
+{
+"p": "PresentationFramework.Royale.dll",
+"h": "7814dbae03d273e2f9a83e10988016b1d70573c1416d61c405a5f9b27faef564",
+"s": 333608,
+"z": 110276,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7814dbae03d273e2f9a83e10988016b1d70573c1416d61c405a5f9b27faef564.gz"
+},
+{
+"p": "PresentationNative_cor3.dll",
+"h": "40d748358cbbf082b609cc57761f27e65d536558c13ae94bcedc312ddae96082",
+"s": 1234728,
+"z": 581214,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/40d748358cbbf082b609cc57761f27e65d536558c13ae94bcedc312ddae96082.gz"
+},
+{
+"p": "PresentationUI.dll",
+"h": "45cc87e7613669f5780d3d607431987a2e6c84540779622235e706c3986a9bc2",
+"s": 1287976,
+"z": 534060,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/45cc87e7613669f5780d3d607431987a2e6c84540779622235e706c3986a9bc2.gz"
+},
+{
+"p": "ReachFramework.dll",
+"h": "77e3c5384ce855fecd3d936bf20cc7a824d2717119ef38f1e7428d3d221884d1",
+"s": 1607504,
+"z": 708184,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/77e3c5384ce855fecd3d936bf20cc7a824d2717119ef38f1e7428d3d221884d1.gz"
+},
+{
+"p": "System.AppContext.dll",
+"h": "653d7260a32a23ce4f3da78e28afd58c89b97d5191c6db9db2d795cea2bef032",
+"s": 15184,
+"z": 9177,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/653d7260a32a23ce4f3da78e28afd58c89b97d5191c6db9db2d795cea2bef032.gz"
+},
+{
+"p": "System.Buffers.dll",
+"h": "ab44ba0bc077af06c374b86a0930f788d5955302cb826cffb6e25a045d0366d7",
+"s": 15144,
+"z": 9156,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ab44ba0bc077af06c374b86a0930f788d5955302cb826cffb6e25a045d0366d7.gz"
+},
+{
+"p": "System.CodeDom.dll",
+"h": "5a3658d8fab51f21da065807451d2474cb6f519cf6a84ad6691996b65d9fc867",
+"s": 489296,
+"z": 208105,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5a3658d8fab51f21da065807451d2474cb6f519cf6a84ad6691996b65d9fc867.gz"
+},
+{
+"p": "System.Collections.Concurrent.dll",
+"h": "107870ca3728b126ba0809bc68336c5bbf5d2fbff807364866ad2cf059c7e229",
+"s": 276264,
+"z": 134837,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/107870ca3728b126ba0809bc68336c5bbf5d2fbff807364866ad2cf059c7e229.gz"
+},
+{
+"p": "System.Collections.dll",
+"h": "5ac6e09327228595e3598de046a34ec482ec0446525c4c9f1dd24af28c04ec18",
+"s": 259880,
+"z": 123065,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5ac6e09327228595e3598de046a34ec482ec0446525c4c9f1dd24af28c04ec18.gz"
+},
+{
+"p": "System.Collections.Immutable.dll",
+"h": "73a5be68c008f4c345e6b631ca90f6e7795e367d08e7967d9ce9efe138f37520",
+"s": 837416,
+"z": 359551,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/73a5be68c008f4c345e6b631ca90f6e7795e367d08e7967d9ce9efe138f37520.gz"
+},
+{
+"p": "System.Collections.NonGeneric.dll",
+"h": "56cdb71f325a034e657e8c5f0bd5bcf69ab5b7e3e24906066e5a79b55bc76abb",
+"s": 104232,
+"z": 44103,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/56cdb71f325a034e657e8c5f0bd5bcf69ab5b7e3e24906066e5a79b55bc76abb.gz"
+},
+{
+"p": "System.Collections.Specialized.dll",
+"h": "5c9c80874365366b5c41bccf48d6a104d247a3e09f485d4d7cc72d91e501be52",
+"s": 104232,
+"z": 47482,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5c9c80874365366b5c41bccf48d6a104d247a3e09f485d4d7cc72d91e501be52.gz"
+},
+{
+"p": "System.ComponentModel.Annotations.dll",
+"h": "0107ea77d363423b4b092b232b1f2b8f049940508a1f38527414fcdef43eb1ef",
+"s": 198440,
+"z": 87659,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/0107ea77d363423b4b092b232b1f2b8f049940508a1f38527414fcdef43eb1ef.gz"
+},
+{
+"p": "System.ComponentModel.DataAnnotations.dll",
+"h": "c8a059fbdd023e83ea0980dc22c4245c5834e2c99a1c24d4f652134e7caa0714",
+"s": 16720,
+"z": 9686,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c8a059fbdd023e83ea0980dc22c4245c5834e2c99a1c24d4f652134e7caa0714.gz"
+},
+{
+"p": "System.ComponentModel.dll",
+"h": "cb8774d737bb17399454d7c7f5c85c3d480f6135276e3d311ac07681cd1171e0",
+"s": 30544,
+"z": 10222,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/cb8774d737bb17399454d7c7f5c85c3d480f6135276e3d311ac07681cd1171e0.gz"
+},
+{
+"p": "System.ComponentModel.EventBasedAsync.dll",
+"h": "4626a6fe0ee7299d395a1c7e7856778affb530bc10064f0da7f69b7197466baf",
+"s": 46888,
+"z": 19382,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4626a6fe0ee7299d395a1c7e7856778affb530bc10064f0da7f69b7197466baf.gz"
+},
+{
+"p": "System.ComponentModel.Primitives.dll",
+"h": "c52c1daa2823af310585cc255a6ec88358506b469e74f9dcf6ea208b9848ada5",
+"s": 79656,
+"z": 34973,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c52c1daa2823af310585cc255a6ec88358506b469e74f9dcf6ea208b9848ada5.gz"
+},
+{
+"p": "System.ComponentModel.TypeConverter.dll",
+"h": "ddbfe029efcb63abcd390ed570ce3c38449c4d445c4acbf37478f7a47f266830",
+"s": 747344,
+"z": 337913,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ddbfe029efcb63abcd390ed570ce3c38449c4d445c4acbf37478f7a47f266830.gz"
+},
+{
+"p": "System.Configuration.ConfigurationManager.dll",
+"h": "858b3bf020f7ce4325d93ed38fa4dccdf5938528af19186fd4b97a23c54477e1",
+"s": 1075024,
+"z": 490168,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/858b3bf020f7ce4325d93ed38fa4dccdf5938528af19186fd4b97a23c54477e1.gz"
+},
+{
+"p": "System.Configuration.dll",
+"h": "4fef5887f46089f5576fccb4cecc11eb999a59628b6b5bbd65d93fb0a8367a00",
+"s": 19280,
+"z": 10253,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4fef5887f46089f5576fccb4cecc11eb999a59628b6b5bbd65d93fb0a8367a00.gz"
+},
+{
+"p": "System.Console.dll",
+"h": "56456be641dd91003719e4e5e1fdcf0107258dcd1768afa7d5649750535cbb4d",
+"s": 173864,
+"z": 77096,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/56456be641dd91003719e4e5e1fdcf0107258dcd1768afa7d5649750535cbb4d.gz"
+},
+{
+"p": "System.Core.dll",
+"h": "0df556f1ab14cf37c45d933b64259986d083af89cc4a10adad96e78acb350b97",
+"s": 23376,
+"z": 11763,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/0df556f1ab14cf37c45d933b64259986d083af89cc4a10adad96e78acb350b97.gz"
+},
+{
+"p": "System.Data.Common.dll",
+"h": "dd0f12ff770e58f79a4175549a73cde74f8cd0d52d9a58230577e01fb8c01641",
+"s": 2860840,
+"z": 1309482,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/dd0f12ff770e58f79a4175549a73cde74f8cd0d52d9a58230577e01fb8c01641.gz"
+},
+{
+"p": "System.Data.DataSetExtensions.dll",
+"h": "5ff2b4b1a6073d9effe0be357e2e129cb69a23a31c5bde0938f475055ebc6431",
+"s": 15656,
+"z": 9147,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5ff2b4b1a6073d9effe0be357e2e129cb69a23a31c5bde0938f475055ebc6431.gz"
+},
+{
+"p": "System.Data.dll",
+"h": "ebe75301ada510bd90164487b2122a1a2bd1438c1ad37c218b267037d38be38f",
+"s": 24872,
+"z": 12250,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ebe75301ada510bd90164487b2122a1a2bd1438c1ad37c218b267037d38be38f.gz"
+},
+{
+"p": "System.Design.dll",
+"h": "1fcb9ec92c8013f844650a544e4f3ce37cc66aa1417f56e9995936ab07d4df68",
+"s": 21800,
+"z": 11340,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/1fcb9ec92c8013f844650a544e4f3ce37cc66aa1417f56e9995936ab07d4df68.gz"
+},
+{
+"p": "System.Diagnostics.Contracts.dll",
+"h": "14eeac76801d0b9288c5175c768056639e274ee767cf7a6cdc8992073580e0b6",
+"s": 16208,
+"z": 9479,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/14eeac76801d0b9288c5175c768056639e274ee767cf7a6cdc8992073580e0b6.gz"
+},
+{
+"p": "System.Diagnostics.Debug.dll",
+"h": "420371db3d1693e6fe8e6ab68ac29a0801c9eda9d86291e7809a48497fe427ee",
+"s": 15656,
+"z": 9338,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/420371db3d1693e6fe8e6ab68ac29a0801c9eda9d86291e7809a48497fe427ee.gz"
+},
+{
+"p": "System.Diagnostics.DiagnosticSource.dll",
+"h": "13b1cc1889a1fe9f00710647cf64b995768b1b5b4d1be18225bade28141330f9",
+"s": 415528,
+"z": 193883,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/13b1cc1889a1fe9f00710647cf64b995768b1b5b4d1be18225bade28141330f9.gz"
+},
+{
+"p": "System.Diagnostics.EventLog.dll",
+"h": "db2ac482d73261f2bcd1f1d52226ed180324ab2584ff02604c10b73586457ae9",
+"s": 386856,
+"z": 172848,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/db2ac482d73261f2bcd1f1d52226ed180324ab2584ff02604c10b73586457ae9.gz"
+},
+{
+"p": "System.Diagnostics.EventLog.Messages.dll",
+"h": "c9a88c294758c3d29c76ae2ce0c88f6ec0371daae37c082145920d2d193cf406",
+"s": 800592,
+"z": 11120,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c9a88c294758c3d29c76ae2ce0c88f6ec0371daae37c082145920d2d193cf406.gz"
+},
+{
+"p": "System.Diagnostics.FileVersionInfo.dll",
+"h": "e770a8c7c37edcbdd5b2c4a6e84664a4e28213fc77b8e88f3fd2455c5515470b",
+"s": 46928,
+"z": 18504,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e770a8c7c37edcbdd5b2c4a6e84664a4e28213fc77b8e88f3fd2455c5515470b.gz"
+},
+{
+"p": "System.Diagnostics.PerformanceCounter.dll",
+"h": "07a688c99b8d43c7e3ddf2391a9e38bc11a1fce998a00d959851c2200ee146e7",
+"s": 288552,
+"z": 137375,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/07a688c99b8d43c7e3ddf2391a9e38bc11a1fce998a00d959851c2200ee146e7.gz"
+},
+{
+"p": "System.Diagnostics.Process.dll",
+"h": "502551208152e97cc356861ee4c1a7093584613936da079fbd753b02715a7efc",
+"s": 337704,
+"z": 155761,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/502551208152e97cc356861ee4c1a7093584613936da079fbd753b02715a7efc.gz"
+},
+{
+"p": "System.Diagnostics.StackTrace.dll",
+"h": "6a4abf7c1def94e83d6639947ebe9127a12ac37ce729adf0730c3b007bfd0119",
+"s": 46888,
+"z": 19977,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6a4abf7c1def94e83d6639947ebe9127a12ac37ce729adf0730c3b007bfd0119.gz"
+},
+{
+"p": "System.Diagnostics.TextWriterTraceListener.dll",
+"h": "8fde35602499613645fb2481b0c2d8f533bce0ab324f96ecf059d84fad7af941",
+"s": 67408,
+"z": 31551,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/8fde35602499613645fb2481b0c2d8f533bce0ab324f96ecf059d84fad7af941.gz"
+},
+{
+"p": "System.Diagnostics.Tools.dll",
+"h": "25c189a9e8530512862a8fd48fc4735de493edf32e4493bb30e9c8fc23910a35",
+"s": 15144,
+"z": 9235,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/25c189a9e8530512862a8fd48fc4735de493edf32e4493bb30e9c8fc23910a35.gz"
+},
+{
+"p": "System.Diagnostics.TraceSource.dll",
+"h": "6f5559ac6374bdabc4108e5e98dbc19db015ca9c7aca0185e476b41013986cd3",
+"s": 145192,
+"z": 64078,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6f5559ac6374bdabc4108e5e98dbc19db015ca9c7aca0185e476b41013986cd3.gz"
+},
+{
+"p": "System.Diagnostics.Tracing.dll",
+"h": "67dcf0e030a51187303b9728ddd4c1bc20c258b4ee08e459b7e4ccc848a4d99f",
+"s": 16208,
+"z": 9592,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/67dcf0e030a51187303b9728ddd4c1bc20c258b4ee08e459b7e4ccc848a4d99f.gz"
+},
+{
+"p": "System.DirectoryServices.dll",
+"h": "07774527b16f2426593a222b204a5e01ce9ca31ed177bfde3d6ef9f80323dd2d",
+"s": 1046312,
+"z": 466373,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/07774527b16f2426593a222b204a5e01ce9ca31ed177bfde3d6ef9f80323dd2d.gz"
+},
+{
+"p": "System.dll",
+"h": "917861e4bb498c6601dd1592b7c0e2bae7504b3da2a3f9639cf4d035a2e895d8",
+"s": 49960,
+"z": 19268,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/917861e4bb498c6601dd1592b7c0e2bae7504b3da2a3f9639cf4d035a2e895d8.gz"
+},
+{
+"p": "System.Drawing.Common.dll",
+"h": "fa75f08b6aae3ac1a156527c56c6bb2c6e6cb61b1b15a0e464d938a18ef5b580",
+"s": 1529640,
+"z": 554258,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/fa75f08b6aae3ac1a156527c56c6bb2c6e6cb61b1b15a0e464d938a18ef5b580.gz"
+},
+{
+"p": "System.Drawing.Design.dll",
+"h": "e4d9951127b30397c4739e97a650cffe08b45777cbe54ce6070c07478d2a7ef0",
+"s": 15184,
+"z": 9269,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e4d9951127b30397c4739e97a650cffe08b45777cbe54ce6070c07478d2a7ef0.gz"
+},
+{
+"p": "System.Drawing.dll",
+"h": "37fdc6a76b6fa58207ee050af0ce5b152bef6f7ba447d1223051df3f4249c59b",
+"s": 21288,
+"z": 11274,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/37fdc6a76b6fa58207ee050af0ce5b152bef6f7ba447d1223051df3f4249c59b.gz"
+},
+{
+"p": "System.Drawing.Primitives.dll",
+"h": "4a0663188138eb16b874e6c7231373586ac7024cc1bdff0bcf66d6678675668c",
+"s": 132904,
+"z": 57654,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4a0663188138eb16b874e6c7231373586ac7024cc1bdff0bcf66d6678675668c.gz"
+},
+{
+"p": "System.Dynamic.Runtime.dll",
+"h": "9d001586f521f9092a53629c28a9b0167e9029ca6e312244af15536920252318",
+"s": 16168,
+"z": 9511,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/9d001586f521f9092a53629c28a9b0167e9029ca6e312244af15536920252318.gz"
+},
+{
+"p": "System.Formats.Asn1.dll",
+"h": "c174ba05aaede43555dfcc9b9113883d8e731e3adb38e2d2ad281bd654f1af88",
+"s": 243536,
+"z": 117580,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c174ba05aaede43555dfcc9b9113883d8e731e3adb38e2d2ad281bd654f1af88.gz"
+},
+{
+"p": "System.Formats.Tar.dll",
+"h": "8e4debb63bf4a71ab84fb0129dfa9cb8a626f89d82ee0f97635b490d3fb34a20",
+"s": 292648,
+"z": 140235,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/8e4debb63bf4a71ab84fb0129dfa9cb8a626f89d82ee0f97635b490d3fb34a20.gz"
+},
+{
+"p": "System.Globalization.Calendars.dll",
+"h": "309601921d40708a0f6a909bb3e1b5c278112233f3ddd84f5103bbf24d96a10b",
+"s": 15696,
+"z": 9378,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/309601921d40708a0f6a909bb3e1b5c278112233f3ddd84f5103bbf24d96a10b.gz"
+},
+{
+"p": "System.Globalization.dll",
+"h": "11cac0cbf223baae0dde7d4bd3ca3e9c7de81f440fdd2f6847fa7870659285bd",
+"s": 15656,
+"z": 9327,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/11cac0cbf223baae0dde7d4bd3ca3e9c7de81f440fdd2f6847fa7870659285bd.gz"
+},
+{
+"p": "System.Globalization.Extensions.dll",
+"h": "03edce24632575fbff75d3a4b80fd530d0520838b2d0460822e7810554efe86a",
+"s": 15144,
+"z": 9238,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/03edce24632575fbff75d3a4b80fd530d0520838b2d0460822e7810554efe86a.gz"
+},
+{
+"p": "System.IO.Compression.Brotli.dll",
+"h": "5fc6d55e292c93c09c05fddf04d64027a4d5e350ce9a58e1cc37e1e7e20009d3",
+"s": 83752,
+"z": 37622,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5fc6d55e292c93c09c05fddf04d64027a4d5e350ce9a58e1cc37e1e7e20009d3.gz"
+},
+{
+"p": "System.IO.Compression.dll",
+"h": "172f0861c0e8dd80b5978ded65e61fe074f186a8e0398fbbbe31d2a858709877",
+"s": 264016,
+"z": 128308,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/172f0861c0e8dd80b5978ded65e61fe074f186a8e0398fbbbe31d2a858709877.gz"
+},
+{
+"p": "System.IO.Compression.FileSystem.dll",
+"h": "d02e2de8262913f8752a7d1cbf0af1824fca3795fe7f1ee542dbd55a7b1538b1",
+"s": 15144,
+"z": 9047,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d02e2de8262913f8752a7d1cbf0af1824fca3795fe7f1ee542dbd55a7b1538b1.gz"
+},
+{
+"p": "System.IO.Compression.Native.dll",
+"h": "49c9bd82f0712336134fd1583e99fa4e3f7a0ae72ed2feb09f006868b27bdff6",
+"s": 828200,
+"z": 375454,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/49c9bd82f0712336134fd1583e99fa4e3f7a0ae72ed2feb09f006868b27bdff6.gz"
+},
+{
+"p": "System.IO.Compression.ZipFile.dll",
+"h": "202dcb6ef7f5e99d09912a009ace4f879e7396f4683854d37e293fe374e1915d",
+"s": 55120,
+"z": 25594,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/202dcb6ef7f5e99d09912a009ace4f879e7396f4683854d37e293fe374e1915d.gz"
+},
+{
+"p": "System.IO.dll",
+"h": "e3d8fc2f1247a25277ad55eea76b3cb716f0fd22bd91e6f171506dc39ecb47f5",
+"s": 15656,
+"z": 9325,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e3d8fc2f1247a25277ad55eea76b3cb716f0fd22bd91e6f171506dc39ecb47f5.gz"
+},
+{
+"p": "System.IO.FileSystem.AccessControl.dll",
+"h": "5bbca7e9496003f80b0e723433f8e3dfa59e9daa5158163f9bd2ca41bd1e2dbc",
+"s": 104232,
+"z": 47196,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5bbca7e9496003f80b0e723433f8e3dfa59e9daa5158163f9bd2ca41bd1e2dbc.gz"
+},
+{
+"p": "System.IO.FileSystem.dll",
+"h": "412e8a01ead54f97a7f6be8739466b649b301c5f6b6189ebb46fb6e929726985",
+"s": 15656,
+"z": 9366,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/412e8a01ead54f97a7f6be8739466b649b301c5f6b6189ebb46fb6e929726985.gz"
+},
+{
+"p": "System.IO.FileSystem.DriveInfo.dll",
+"h": "6359677954ad1e2b3579e32bd67584ccb5d8c1a3b27529b55a5a1c909c2ac61c",
+"s": 55080,
+"z": 22718,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6359677954ad1e2b3579e32bd67584ccb5d8c1a3b27529b55a5a1c909c2ac61c.gz"
+},
+{
+"p": "System.IO.FileSystem.Primitives.dll",
+"h": "5fc745b41e624742cec43b136b52ab8813dc1e21dd0453d067a483cbad8be87a",
+"s": 15184,
+"z": 9263,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5fc745b41e624742cec43b136b52ab8813dc1e21dd0453d067a483cbad8be87a.gz"
+},
+{
+"p": "System.IO.FileSystem.Watcher.dll",
+"h": "f3d8e7cbd4683d142b161420e059688e07366c1328841a32aaf72609d2f37bac",
+"s": 87888,
+"z": 40880,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f3d8e7cbd4683d142b161420e059688e07366c1328841a32aaf72609d2f37bac.gz"
+},
+{
+"p": "System.IO.IsolatedStorage.dll",
+"h": "2221499d1bb22ac4e3053e9af2a7c9b255af5b4dd2f7d8ef014fe86c4b70b21e",
+"s": 91984,
+"z": 40180,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2221499d1bb22ac4e3053e9af2a7c9b255af5b4dd2f7d8ef014fe86c4b70b21e.gz"
+},
+{
+"p": "System.IO.MemoryMappedFiles.dll",
+"h": "ec5f59bf370164ee27d0972b9e35f6daced96d5abce1e06d96f1eef61bc28387",
+"s": 83752,
+"z": 36745,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ec5f59bf370164ee27d0972b9e35f6daced96d5abce1e06d96f1eef61bc28387.gz"
+},
+{
+"p": "System.IO.Packaging.dll",
+"h": "3047991f2d56e9d79e8caeee97db079d4210276290562bd405e59d2e03602e7a",
+"s": 292688,
+"z": 129107,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3047991f2d56e9d79e8caeee97db079d4210276290562bd405e59d2e03602e7a.gz"
+},
+{
+"p": "System.IO.Pipes.AccessControl.dll",
+"h": "1df429651d9aec78ee287efa1ebeaab16617a69463909dae4ffea23f386fda29",
+"s": 16168,
+"z": 9627,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/1df429651d9aec78ee287efa1ebeaab16617a69463909dae4ffea23f386fda29.gz"
+},
+{
+"p": "System.IO.Pipes.dll",
+"h": "12002e9bc716f0a133ca2713186fe4f25f8e86574e50c619bcedaff8e9d8f09a",
+"s": 165672,
+"z": 75920,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/12002e9bc716f0a133ca2713186fe4f25f8e86574e50c619bcedaff8e9d8f09a.gz"
+},
+{
+"p": "System.IO.UnmanagedMemoryStream.dll",
+"h": "d41e7c5072bf1e2a7f466656c6830ebef5ba14b01d0e10232d1e4f0566ec9cb1",
+"s": 15144,
+"z": 9272,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d41e7c5072bf1e2a7f466656c6830ebef5ba14b01d0e10232d1e4f0566ec9cb1.gz"
+},
+{
+"p": "System.Linq.dll",
+"h": "4bd64ed212fec6636ca91cf3f86caa955c3af26e3d0454dbde8b844737c98bd2",
+"s": 542504,
+"z": 239086,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4bd64ed212fec6636ca91cf3f86caa955c3af26e3d0454dbde8b844737c98bd2.gz"
+},
+{
+"p": "System.Linq.Expressions.dll",
+"h": "f7e56e569afd44ae435a326908c4bd2f6d12462979cbff50e2eaea4ce53feccd",
+"s": 3675944,
+"z": 1225611,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f7e56e569afd44ae435a326908c4bd2f6d12462979cbff50e2eaea4ce53feccd.gz"
+},
+{
+"p": "System.Linq.Parallel.dll",
+"h": "dbc610b9bc6b33c5323e0b8b8ee28da6f48b8d21e322f331df4209ea3e670a51",
+"s": 804648,
+"z": 329130,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/dbc610b9bc6b33c5323e0b8b8ee28da6f48b8d21e322f331df4209ea3e670a51.gz"
+},
+{
+"p": "System.Linq.Queryable.dll",
+"h": "38ff8f209aa3a6f8f3bb280aec6e4f30fd81fe44f7088c3f808dd86e900d3ad1",
+"s": 173864,
+"z": 60824,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/38ff8f209aa3a6f8f3bb280aec6e4f30fd81fe44f7088c3f808dd86e900d3ad1.gz"
+},
+{
+"p": "System.Memory.dll",
+"h": "3abf749525f74a3538d697cf5fcc53f9ca8c69d3050b7b180ab579ebf53ed723",
+"s": 157520,
+"z": 73930,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3abf749525f74a3538d697cf5fcc53f9ca8c69d3050b7b180ab579ebf53ed723.gz"
+},
+{
+"p": "System.Net.dll",
+"h": "78559f94d7d189f34ff4c29dc593e3ca22ac5511da31efdc66f57e9cbc4c3969",
+"s": 17192,
+"z": 9844,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/78559f94d7d189f34ff4c29dc593e3ca22ac5511da31efdc66f57e9cbc4c3969.gz"
+},
+{
+"p": "System.Net.Http.dll",
+"h": "2536c365f489d52db067f44c2267442be83d437ec23d371ac2290ae1f25aabaa",
+"s": 1734440,
+"z": 799593,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2536c365f489d52db067f44c2267442be83d437ec23d371ac2290ae1f25aabaa.gz"
+},
+{
+"p": "System.Net.Http.Json.dll",
+"h": "d7542a679339bd668241e401169e6b7994175e0125bbf578af0870c1b8829449",
+"s": 128808,
+"z": 56533,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d7542a679339bd668241e401169e6b7994175e0125bbf578af0870c1b8829449.gz"
+},
+{
+"p": "System.Net.HttpListener.dll",
+"h": "70e57a15fdb11ed3334539a4380105d42b2d3571119ae53b6d61252f6ba38b99",
+"s": 550696,
+"z": 260525,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/70e57a15fdb11ed3334539a4380105d42b2d3571119ae53b6d61252f6ba38b99.gz"
+},
+{
+"p": "System.Net.Mail.dll",
+"h": "40caa418bd6ec62c5da04040e0f5d32621429284a857e9a4affc2a638263cd38",
+"s": 431952,
+"z": 206290,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/40caa418bd6ec62c5da04040e0f5d32621429284a857e9a4affc2a638263cd38.gz"
+},
+{
+"p": "System.Net.NameResolution.dll",
+"h": "aa663befdd453bdca9c04e064a72520ba670d0daacd9a59fd2b7533605e159fc",
+"s": 112464,
+"z": 53889,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/aa663befdd453bdca9c04e064a72520ba670d0daacd9a59fd2b7533605e159fc.gz"
+},
+{
+"p": "System.Net.NetworkInformation.dll",
+"h": "3c993ce2632e86e47219cf4cbc43ae2809fac2c46ccfe58b52b0e01941650a1c",
+"s": 157480,
+"z": 72372,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3c993ce2632e86e47219cf4cbc43ae2809fac2c46ccfe58b52b0e01941650a1c.gz"
+},
+{
+"p": "System.Net.Ping.dll",
+"h": "be5b59df6c8cf2ad6814116150588c54c1d36c92a68762b3d142d637014296dd",
+"s": 96040,
+"z": 45411,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/be5b59df6c8cf2ad6814116150588c54c1d36c92a68762b3d142d637014296dd.gz"
+},
+{
+"p": "System.Net.Primitives.dll",
+"h": "b508776c9890874e7b86f78487162a882d9a9f0d6b80ec07e981d18d5b6fe682",
+"s": 231208,
+"z": 115270,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b508776c9890874e7b86f78487162a882d9a9f0d6b80ec07e981d18d5b6fe682.gz"
+},
+{
+"p": "System.Net.Quic.dll",
+"h": "d745b4493adc50afed69c97ab6c73aca462bea873862a73b89f67a8287a275cb",
+"s": 288592,
+"z": 134907,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d745b4493adc50afed69c97ab6c73aca462bea873862a73b89f67a8287a275cb.gz"
+},
+{
+"p": "System.Net.Requests.dll",
+"h": "441b07904aaea7817c240d12a26d5775006d7565614103b10ece92754753226e",
+"s": 345896,
+"z": 167223,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/441b07904aaea7817c240d12a26d5775006d7565614103b10ece92754753226e.gz"
+},
+{
+"p": "System.Net.Security.dll",
+"h": "bf782db98ae5622edda309cf381368cb724439da6ed9ba6bb9f7e634a76f5518",
+"s": 669520,
+"z": 302650,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/bf782db98ae5622edda309cf381368cb724439da6ed9ba6bb9f7e634a76f5518.gz"
+},
+{
+"p": "System.Net.ServicePoint.dll",
+"h": "37fdefcea223b216967547f96e6d6333c580e9b7da40e4cafffb16776d0e6757",
+"s": 46888,
+"z": 19520,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/37fdefcea223b216967547f96e6d6333c580e9b7da40e4cafffb16776d0e6757.gz"
+},
+{
+"p": "System.Net.Sockets.dll",
+"h": "8c519dcf15f16530b03daa074d92e25140db2ddae7e6c6e9939086c5791b961f",
+"s": 546640,
+"z": 251498,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/8c519dcf15f16530b03daa074d92e25140db2ddae7e6c6e9939086c5791b961f.gz"
+},
+{
+"p": "System.Net.WebClient.dll",
+"h": "e21899b31cb3c482b3e869d2e34ad3e433785b590a1beac8d3d2f9aafbd99d2b",
+"s": 169768,
+"z": 77667,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e21899b31cb3c482b3e869d2e34ad3e433785b590a1beac8d3d2f9aafbd99d2b.gz"
+},
+{
+"p": "System.Net.WebHeaderCollection.dll",
+"h": "41638cb879918184e7e564bc700c4671408219d1fe4c9b4febd33769730a5e01",
+"s": 67368,
+"z": 29394,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/41638cb879918184e7e564bc700c4671408219d1fe4c9b4febd33769730a5e01.gz"
+},
+{
+"p": "System.Net.WebProxy.dll",
+"h": "2c5d866985adf64170715dbdbec635184482cedbbace169ed47f8a623bf0b5b0",
+"s": 42792,
+"z": 18911,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2c5d866985adf64170715dbdbec635184482cedbbace169ed47f8a623bf0b5b0.gz"
+},
+{
+"p": "System.Net.WebSockets.Client.dll",
+"h": "51791f674d58514ed62772fca726ceb8ad9366eaf7a2d5f0c78e4a3c354cefae",
+"s": 100136,
+"z": 46842,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/51791f674d58514ed62772fca726ceb8ad9366eaf7a2d5f0c78e4a3c354cefae.gz"
+},
+{
+"p": "System.Net.WebSockets.dll",
+"h": "5e5e6040b16195d017ddcff729118dd6d7656ae82cc34050cab4d980589604d6",
+"s": 190248,
+"z": 91883,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5e5e6040b16195d017ddcff729118dd6d7656ae82cc34050cab4d980589604d6.gz"
+},
+{
+"p": "System.Numerics.dll",
+"h": "b3b841ae76e30067bc75bc2142db4eb5e4cc248cf3011ec9de4f4ad73d569c33",
+"s": 15184,
+"z": 9119,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b3b841ae76e30067bc75bc2142db4eb5e4cc248cf3011ec9de4f4ad73d569c33.gz"
+},
+{
+"p": "System.Numerics.Tensors.dll",
+"h": "0e59eb423d5a7d82998a0537653565d05033b07c606d59ed0756c2ff028343da",
+"s": 442680,
+"z": 128377,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/0e59eb423d5a7d82998a0537653565d05033b07c606d59ed0756c2ff028343da.gz"
+},
+{
+"p": "System.Numerics.Vectors.dll",
+"h": "9d88ad8ac33094f2c83f5eddd9a4eabb9866b336296a5f95220f75376a5cb4a6",
+"s": 15656,
+"z": 9317,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/9d88ad8ac33094f2c83f5eddd9a4eabb9866b336296a5f95220f75376a5cb4a6.gz"
+},
+{
+"p": "System.ObjectModel.dll",
+"h": "7a1e18cc2dbaa4508f0566acec774dafa4c221b134f22de5a77a3662cceb128c",
+"s": 79656,
+"z": 34780,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7a1e18cc2dbaa4508f0566acec774dafa4c221b134f22de5a77a3662cceb128c.gz"
+},
+{
+"p": "System.Printing.dll",
+"h": "cd3b326eec8f79372a462a7cebeebfa00f144b737bd9e1134c950794fd79870a",
+"s": 980776,
+"z": 409896,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/cd3b326eec8f79372a462a7cebeebfa00f144b737bd9e1134c950794fd79870a.gz"
+},
+{
+"p": "System.Private.CoreLib.dll",
+"h": "fcadcc41a95cd1dfc9116b336ef83ca4e9545850a42860b32e010f360ee490ce",
+"s": 13174568,
+"z": 5596854,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/fcadcc41a95cd1dfc9116b336ef83ca4e9545850a42860b32e010f360ee490ce.gz"
+},
+{
+"p": "System.Private.DataContractSerialization.dll",
+"h": "c108330dc1708c8c5bd2d144aca84e18778c67d447107caa429630666dc7a8e7",
+"s": 2082640,
+"z": 899011,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c108330dc1708c8c5bd2d144aca84e18778c67d447107caa429630666dc7a8e7.gz"
+},
+{
+"p": "System.Private.Uri.dll",
+"h": "d9a22fe94a24e1b2bba7d39fadf9221b05c8d1ab8fa522c9fe2b4f5fb817a1e5",
+"s": 259880,
+"z": 138450,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d9a22fe94a24e1b2bba7d39fadf9221b05c8d1ab8fa522c9fe2b4f5fb817a1e5.gz"
+},
+{
+"p": "System.Private.Xml.dll",
+"h": "af5c5bc7c3b68ba3c2e222b78e6d592abfe4754c8caa94e962ea31f8a5ee91dc",
+"s": 7997264,
+"z": 3514145,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/af5c5bc7c3b68ba3c2e222b78e6d592abfe4754c8caa94e962ea31f8a5ee91dc.gz"
+},
+{
+"p": "System.Private.Xml.Linq.dll",
+"h": "3674fbb237b05bd130a89c667d72d3f2c4b974b0321053d315186b41d4c287db",
+"s": 403280,
+"z": 187701,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3674fbb237b05bd130a89c667d72d3f2c4b974b0321053d315186b41d4c287db.gz"
+},
+{
+"p": "System.Reflection.DispatchProxy.dll",
+"h": "4d6b71015ca7fb0db24f377eb72699a4181a2e0452d6447b238e16f6d9527375",
+"s": 75560,
+"z": 34286,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4d6b71015ca7fb0db24f377eb72699a4181a2e0452d6447b238e16f6d9527375.gz"
+},
+{
+"p": "System.Reflection.dll",
+"h": "434727aec8738537b63669375493dd91cd2e8df4c6b8a5dc76231de0e7c381f0",
+"s": 16208,
+"z": 9555,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/434727aec8738537b63669375493dd91cd2e8df4c6b8a5dc76231de0e7c381f0.gz"
+},
+{
+"p": "System.Reflection.Emit.dll",
+"h": "e43163f8b84f8da225cf3a64decf5f397df2275c4261d89c9db861af7ccc03dc",
+"s": 128848,
+"z": 60033,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e43163f8b84f8da225cf3a64decf5f397df2275c4261d89c9db861af7ccc03dc.gz"
+},
+{
+"p": "System.Reflection.Emit.ILGeneration.dll",
+"h": "66bb6635e70a0e1dc10bfb15c21c8b1af601a4c6bd1a21f5a556fe070d5344d7",
+"s": 15696,
+"z": 9354,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/66bb6635e70a0e1dc10bfb15c21c8b1af601a4c6bd1a21f5a556fe070d5344d7.gz"
+},
+{
+"p": "System.Reflection.Emit.Lightweight.dll",
+"h": "66c212eb3cc3e1a50eb0020aa51dab1f6c284ea0b13ee133c3e49fe32e905ab9",
+"s": 15696,
+"z": 9304,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/66c212eb3cc3e1a50eb0020aa51dab1f6c284ea0b13ee133c3e49fe32e905ab9.gz"
+},
+{
+"p": "System.Reflection.Extensions.dll",
+"h": "6e936c3abddfe0262b836bc13e938ae0f90021253a4e1d4fbeb2a65127bb62dd",
+"s": 15184,
+"z": 9229,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6e936c3abddfe0262b836bc13e938ae0f90021253a4e1d4fbeb2a65127bb62dd.gz"
+},
+{
+"p": "System.Reflection.Metadata.dll",
+"h": "e1378581c87f37fdac6dc85fbd8e80b847f666f3cc03525811bcfda21a580b13",
+"s": 1115944,
+"z": 481504,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e1378581c87f37fdac6dc85fbd8e80b847f666f3cc03525811bcfda21a580b13.gz"
+},
+{
+"p": "System.Reflection.Primitives.dll",
+"h": "2ab607aef34fa1e07f1e37b80d1ec57fc3d005679b695e417603866d2b8dfed0",
+"s": 15696,
+"z": 9440,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2ab607aef34fa1e07f1e37b80d1ec57fc3d005679b695e417603866d2b8dfed0.gz"
+},
+{
+"p": "System.Reflection.TypeExtensions.dll",
+"h": "7f349e16cd9305e098d83937b01ae617c11001921301420b644f21ebaf4348bb",
+"s": 42792,
+"z": 16301,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7f349e16cd9305e098d83937b01ae617c11001921301420b644f21ebaf4348bb.gz"
+},
+{
+"p": "System.Resources.Extensions.dll",
+"h": "b2c876b37827acb754dae7884f8504ba93b02d51aaa3b199f0542de9b9ab49ec",
+"s": 137000,
+"z": 62343,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b2c876b37827acb754dae7884f8504ba93b02d51aaa3b199f0542de9b9ab49ec.gz"
+},
+{
+"p": "System.Resources.Reader.dll",
+"h": "199b84bfdc8e46c76f377582270e72985576604671696444b0382598d395ba35",
+"s": 15184,
+"z": 9190,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/199b84bfdc8e46c76f377582270e72985576604671696444b0382598d395ba35.gz"
+},
+{
+"p": "System.Resources.ResourceManager.dll",
+"h": "abd731176693842b5f63d61afd4aa6dc53056d1ca274d23ff361a24b3dba221f",
+"s": 15656,
+"z": 9300,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/abd731176693842b5f63d61afd4aa6dc53056d1ca274d23ff361a24b3dba221f.gz"
+},
+{
+"p": "System.Resources.Writer.dll",
+"h": "02953480146c3b84d8abbe13db20d9f41754660290dd13ff873c841712efe3cc",
+"s": 50984,
+"z": 23850,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/02953480146c3b84d8abbe13db20d9f41754660290dd13ff873c841712efe3cc.gz"
+},
+{
+"p": "System.Runtime.CompilerServices.Unsafe.dll",
+"h": "bbeb3a69b1b68afae23b64ab9315b866709ffe20d62139156a94fee7e47279a1",
+"s": 15144,
+"z": 9169,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/bbeb3a69b1b68afae23b64ab9315b866709ffe20d62139156a94fee7e47279a1.gz"
+},
+{
+"p": "System.Runtime.CompilerServices.VisualC.dll",
+"h": "920a23217cacbd2a99c1733db8f535e33e6c67f1ed64010818c927be000be5e6",
+"s": 30504,
+"z": 10884,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/920a23217cacbd2a99c1733db8f535e33e6c67f1ed64010818c927be000be5e6.gz"
+},
+{
+"p": "System.Runtime.dll",
+"h": "fab058931fb44828eb40cf55d9c582492dd4e89254304aafb9b84451a5e9f20f",
+"s": 43304,
+"z": 17828,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/fab058931fb44828eb40cf55d9c582492dd4e89254304aafb9b84451a5e9f20f.gz"
+},
+{
+"p": "System.Runtime.Extensions.dll",
+"h": "5d38d0b028215adb6e26931a2d0d5d96fd48a2e3dfe3bf28f768a2dfd9970296",
+"s": 17704,
+"z": 10083,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5d38d0b028215adb6e26931a2d0d5d96fd48a2e3dfe3bf28f768a2dfd9970296.gz"
+},
+{
+"p": "System.Runtime.Handles.dll",
+"h": "3fac02be30bb1d443188601f8ea9d45ae0ebde4ca51b1e5ff9fcd724823db56f",
+"s": 15144,
+"z": 9267,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3fac02be30bb1d443188601f8ea9d45ae0ebde4ca51b1e5ff9fcd724823db56f.gz"
+},
+{
+"p": "System.Runtime.InteropServices.dll",
+"h": "41a02b1b65c887e856142adda6b347525a59a30b997c7dfe4e9fbdfd8319a57c",
+"s": 96040,
+"z": 43867,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/41a02b1b65c887e856142adda6b347525a59a30b997c7dfe4e9fbdfd8319a57c.gz"
+},
+{
+"p": "System.Runtime.InteropServices.JavaScript.dll",
+"h": "fa4d3fde521cda360003332f431b8585e695397728fcbb48c3a7d265fe15b239",
+"s": 50984,
+"z": 17659,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/fa4d3fde521cda360003332f431b8585e695397728fcbb48c3a7d265fe15b239.gz"
+},
+{
+"p": "System.Runtime.InteropServices.RuntimeInformation.dll",
+"h": "2923230377831f959dd141271dedd289b682fa61afac03fd407b81b2973ed928",
+"s": 15144,
+"z": 9207,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2923230377831f959dd141271dedd289b682fa61afac03fd407b81b2973ed928.gz"
+},
+{
+"p": "System.Runtime.Intrinsics.dll",
+"h": "f42160b0b28622341b1302f572f1ff6186b42bd658144901af91ea5eda07a1ff",
+"s": 16680,
+"z": 9711,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f42160b0b28622341b1302f572f1ff6186b42bd658144901af91ea5eda07a1ff.gz"
+},
+{
+"p": "System.Runtime.Loader.dll",
+"h": "35955339df254b489043154e770fb569e644682a6f44bb3a230bcd0d661e95c2",
+"s": 15656,
+"z": 9374,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/35955339df254b489043154e770fb569e644682a6f44bb3a230bcd0d661e95c2.gz"
+},
+{
+"p": "System.Runtime.Numerics.dll",
+"h": "13670c46b8704c1edeb1430cc801aa559f351752baba8ca834e4d45729b9b659",
+"s": 329552,
+"z": 159472,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/13670c46b8704c1edeb1430cc801aa559f351752baba8ca834e4d45729b9b659.gz"
+},
+{
+"p": "System.Runtime.Serialization.dll",
+"h": "0ed92f377b1594dcf04b08b6eefb975508a5c2e53c0825e3ab1ae07fc6465ef0",
+"s": 16680,
+"z": 9601,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/0ed92f377b1594dcf04b08b6eefb975508a5c2e53c0825e3ab1ae07fc6465ef0.gz"
+},
+{
+"p": "System.Runtime.Serialization.Formatters.dll",
+"h": "00e997360ea0cc7771bae88fc19cae09b5f08c514a64a91b0207f7b44e085b4c",
+"s": 309032,
+"z": 152437,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/00e997360ea0cc7771bae88fc19cae09b5f08c514a64a91b0207f7b44e085b4c.gz"
+},
+{
+"p": "System.Runtime.Serialization.Json.dll",
+"h": "ead43ea322547b7ad4e9c65235074afa400e768eeaf575589eae55663e086dd0",
+"s": 15656,
+"z": 9314,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ead43ea322547b7ad4e9c65235074afa400e768eeaf575589eae55663e086dd0.gz"
+},
+{
+"p": "System.Runtime.Serialization.Primitives.dll",
+"h": "ceeb41f7a47a510af97db1a75a1944342581145bb734589dc8511f73e45cf52e",
+"s": 38736,
+"z": 15273,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ceeb41f7a47a510af97db1a75a1944342581145bb734589dc8511f73e45cf52e.gz"
+},
+{
+"p": "System.Runtime.Serialization.Xml.dll",
+"h": "29b60216dad92592e6aa0b79737aa792a009cda8176dfbb56f685143b91f692a",
+"s": 16680,
+"z": 9646,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/29b60216dad92592e6aa0b79737aa792a009cda8176dfbb56f685143b91f692a.gz"
+},
+{
+"p": "System.Security.AccessControl.dll",
+"h": "1102fa55836e26234207cb1b2bc265daba2225df08f2755ae73cb25429e4973a",
+"s": 231248,
+"z": 108830,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/1102fa55836e26234207cb1b2bc265daba2225df08f2755ae73cb25429e4973a.gz"
+},
+{
+"p": "System.Security.Claims.dll",
+"h": "7e2400b5ae1c853ac037e449a9a7bf9f14c9b0954228694212c232fe03574b5d",
+"s": 100136,
+"z": 43502,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7e2400b5ae1c853ac037e449a9a7bf9f14c9b0954228694212c232fe03574b5d.gz"
+},
+{
+"p": "System.Security.Cryptography.Algorithms.dll",
+"h": "6e4987f4e42375e6aa2973554cf75f7b17507e5809247bb950d3beb683e315cc",
+"s": 17192,
+"z": 9801,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6e4987f4e42375e6aa2973554cf75f7b17507e5809247bb950d3beb683e315cc.gz"
+},
+{
+"p": "System.Security.Cryptography.Cng.dll",
+"h": "5b5459d06e93c9356123de04e4f58ca614927869f54a21ab8c91aeef4d410af7",
+"s": 16208,
+"z": 9558,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5b5459d06e93c9356123de04e4f58ca614927869f54a21ab8c91aeef4d410af7.gz"
+},
+{
+"p": "System.Security.Cryptography.Csp.dll",
+"h": "78587e1c01f69d3128c6a767dddfbd67ed1de58e0a856d1c3f49c2d692a0de6c",
+"s": 15656,
+"z": 9387,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/78587e1c01f69d3128c6a767dddfbd67ed1de58e0a856d1c3f49c2d692a0de6c.gz"
+},
+{
+"p": "System.Security.Cryptography.dll",
+"h": "334cb41e22474c6b29749e1ad8b6b5e9cdc839c6210f1af12619af9fb9cc3420",
+"s": 2049832,
+"z": 872111,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/334cb41e22474c6b29749e1ad8b6b5e9cdc839c6210f1af12619af9fb9cc3420.gz"
+},
+{
+"p": "System.Security.Cryptography.Encoding.dll",
+"h": "59c4e312a991e2c6a5b0563fbad3d35e44c0a1a539925b41b1f6c2093388e0a3",
+"s": 15656,
+"z": 9330,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/59c4e312a991e2c6a5b0563fbad3d35e44c0a1a539925b41b1f6c2093388e0a3.gz"
+},
+{
+"p": "System.Security.Cryptography.OpenSsl.dll",
+"h": "f3b2455cccb12da070bad73d685f6bc3efd097ed62cafaae600d901484964439",
+"s": 15144,
+"z": 9261,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f3b2455cccb12da070bad73d685f6bc3efd097ed62cafaae600d901484964439.gz"
+},
+{
+"p": "System.Security.Cryptography.Pkcs.dll",
+"h": "390674ec9e7e0a49c843eb0130113f20c0a43b04b71741d6bb345eea9a8d3f2f",
+"s": 767824,
+"z": 339666,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/390674ec9e7e0a49c843eb0130113f20c0a43b04b71741d6bb345eea9a8d3f2f.gz"
+},
+{
+"p": "System.Security.Cryptography.Primitives.dll",
+"h": "01dbcc9ff1bf3669a8432bcb681b51f810b4bdf9294f4a6719f4b8a4bc5a330b",
+"s": 15696,
+"z": 9405,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/01dbcc9ff1bf3669a8432bcb681b51f810b4bdf9294f4a6719f4b8a4bc5a330b.gz"
+},
+{
+"p": "System.Security.Cryptography.ProtectedData.dll",
+"h": "9cf4c84ff0275fbf18c42a34dfee7cab5ec1fd8b8ab7fb5d76b8dd1141b51a65",
+"s": 55120,
+"z": 23923,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/9cf4c84ff0275fbf18c42a34dfee7cab5ec1fd8b8ab7fb5d76b8dd1141b51a65.gz"
+},
+{
+"p": "System.Security.Cryptography.X509Certificates.dll",
+"h": "69f09579c1acfce5a2d78dcede8133af532f0bfb667405541bc112a559561202",
+"s": 16680,
+"z": 9753,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/69f09579c1acfce5a2d78dcede8133af532f0bfb667405541bc112a559561202.gz"
+},
+{
+"p": "System.Security.Cryptography.Xml.dll",
+"h": "677370d3a74948fcf6cbce8ad10621438365d507435a27f0411e54905c67b77e",
+"s": 489256,
+"z": 217435,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/677370d3a74948fcf6cbce8ad10621438365d507435a27f0411e54905c67b77e.gz"
+},
+{
+"p": "System.Security.dll",
+"h": "f5757ffe106ecdc52df555738a6cc9209f0141ce218837811c9c223784827ec1",
+"s": 18216,
+"z": 10062,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f5757ffe106ecdc52df555738a6cc9209f0141ce218837811c9c223784827ec1.gz"
+},
+{
+"p": "System.Security.Permissions.dll",
+"h": "cdb99b124c251b34871ec0c8d79ba317ecdf7d2552226e69ac73d234ec199ede",
+"s": 186192,
+"z": 72862,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/cdb99b124c251b34871ec0c8d79ba317ecdf7d2552226e69ac73d234ec199ede.gz"
+},
+{
+"p": "System.Security.Principal.dll",
+"h": "759d6da994535591c08a4fce4c1e3bbfb4a46e7fd37ecfc8cbbdeea4ad49706c",
+"s": 15144,
+"z": 9210,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/759d6da994535591c08a4fce4c1e3bbfb4a46e7fd37ecfc8cbbdeea4ad49706c.gz"
+},
+{
+"p": "System.Security.Principal.Windows.dll",
+"h": "f9aa1a8d40de706bbfa7920cb243f431b45a33e55ec3d4ae9148fbffb5887a42",
+"s": 186152,
+"z": 89413,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f9aa1a8d40de706bbfa7920cb243f431b45a33e55ec3d4ae9148fbffb5887a42.gz"
+},
+{
+"p": "System.Security.SecureString.dll",
+"h": "dc5cd813d55beb01f4c68d011d7b910c2b4800d94feb7f42a5f3493b9043b2bf",
+"s": 15144,
+"z": 9243,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/dc5cd813d55beb01f4c68d011d7b910c2b4800d94feb7f42a5f3493b9043b2bf.gz"
+},
+{
+"p": "System.ServiceModel.Web.dll",
+"h": "4137b4ee75ad1809a22e2f9b4a4a3e35c9cdd6198071f8a7579d4659887a688e",
+"s": 16680,
+"z": 9610,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4137b4ee75ad1809a22e2f9b4a4a3e35c9cdd6198071f8a7579d4659887a688e.gz"
+},
+{
+"p": "System.ServiceProcess.dll",
+"h": "b47c5afeb15010f333e0ecb655f99feac27da235e0eecc11d070e1bf7f534eba",
+"s": 15656,
+"z": 9361,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b47c5afeb15010f333e0ecb655f99feac27da235e0eecc11d070e1bf7f534eba.gz"
+},
+{
+"p": "System.Text.Encoding.CodePages.dll",
+"h": "3b02d69231c817db6eda008bcc42d53aed022dfbf4bf2f399fee42933f704cb7",
+"s": 861992,
+"z": 584237,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3b02d69231c817db6eda008bcc42d53aed022dfbf4bf2f399fee42933f704cb7.gz"
+},
+{
+"p": "System.Text.Encoding.dll",
+"h": "d1fc5808ee1addc1bdc1e323945e0834eb50058135005e01575d7cff05ba09e8",
+"s": 15656,
+"z": 9290,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d1fc5808ee1addc1bdc1e323945e0834eb50058135005e01575d7cff05ba09e8.gz"
+},
+{
+"p": "System.Text.Encoding.Extensions.dll",
+"h": "d75fc1015cebf2bad93bacdd3b93bd402c9fff7805b026332555a01a3b95260a",
+"s": 15696,
+"z": 9338,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d75fc1015cebf2bad93bacdd3b93bd402c9fff7805b026332555a01a3b95260a.gz"
+},
+{
+"p": "System.Text.Encodings.Web.dll",
+"h": "668c0ec9237bb0a34c3621d67dcd5901ac9462d51e533968831c9c043648c5a5",
+"s": 132904,
+"z": 57237,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/668c0ec9237bb0a34c3621d67dcd5901ac9462d51e533968831c9c043648c5a5.gz"
+},
+{
+"p": "System.Text.Json.dll",
+"h": "405f403e83e4d335d5659ae916f2107d624b10c4c647f01cb74dd7364c1a07b5",
+"s": 1500968,
+"z": 640827,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/405f403e83e4d335d5659ae916f2107d624b10c4c647f01cb74dd7364c1a07b5.gz"
+},
+{
+"p": "System.Text.RegularExpressions.dll",
+"h": "9eed8a6967b8b883e2ed7a6e78b7b4ec33fbafde60ab12320c17b641422d1093",
+"s": 1021736,
+"z": 483066,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/9eed8a6967b8b883e2ed7a6e78b7b4ec33fbafde60ab12320c17b641422d1093.gz"
+},
+{
+"p": "System.Threading.AccessControl.dll",
+"h": "5ce0fde9144b070dd7848c4050e5b0123dd18b1a698cbd734adb09f1d5939ca2",
+"s": 83752,
+"z": 34927,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5ce0fde9144b070dd7848c4050e5b0123dd18b1a698cbd734adb09f1d5939ca2.gz"
+},
+{
+"p": "System.Threading.Channels.dll",
+"h": "1445b57b3cdb45001783e98e11f750727bed4b99eec3c6f8f964ee20edac7f01",
+"s": 132904,
+"z": 61815,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/1445b57b3cdb45001783e98e11f750727bed4b99eec3c6f8f964ee20edac7f01.gz"
+},
+{
+"p": "System.Threading.dll",
+"h": "5088d88980d3437f8f3967520c2340409b48e3cfbc22085e0000547935a00ea1",
+"s": 83752,
+"z": 39776,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5088d88980d3437f8f3967520c2340409b48e3cfbc22085e0000547935a00ea1.gz"
+},
+{
+"p": "System.Threading.Overlapped.dll",
+"h": "f6aad4de2cb7733aa85fd0195330bdf3a0a9bdf5e8633051de4973b937b77732",
+"s": 15656,
+"z": 9368,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f6aad4de2cb7733aa85fd0195330bdf3a0a9bdf5e8633051de4973b937b77732.gz"
+},
+{
+"p": "System.Threading.Tasks.Dataflow.dll",
+"h": "58823d1daad516f174d9a030d79ac0a5e387eaf3085bef42e1a71f903810dadf",
+"s": 489296,
+"z": 222797,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/58823d1daad516f174d9a030d79ac0a5e387eaf3085bef42e1a71f903810dadf.gz"
+},
+{
+"p": "System.Threading.Tasks.dll",
+"h": "96cc77cb6f41671c4be2012bab96ff3865ea61dec7072daf6c9f7317d1f50620",
+"s": 16680,
+"z": 9647,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/96cc77cb6f41671c4be2012bab96ff3865ea61dec7072daf6c9f7317d1f50620.gz"
+},
+{
+"p": "System.Threading.Tasks.Extensions.dll",
+"h": "e0c404955c0d4c235deec9daf4869c63ea3945b346511bd9b94ffc6cc487fa79",
+"s": 15656,
+"z": 9353,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e0c404955c0d4c235deec9daf4869c63ea3945b346511bd9b94ffc6cc487fa79.gz"
+},
+{
+"p": "System.Threading.Tasks.Parallel.dll",
+"h": "16d5cc9db1e300f16f0647e2110fcf1977ae689aa0e12c0b79bdecb5ff22e7dd",
+"s": 132944,
+"z": 60705,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/16d5cc9db1e300f16f0647e2110fcf1977ae689aa0e12c0b79bdecb5ff22e7dd.gz"
+},
+{
+"p": "System.Threading.Thread.dll",
+"h": "b2c63e74d1fe1fe204b430dd6696143ea1585c8167354d80803531b6718cb405",
+"s": 15696,
+"z": 9410,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/b2c63e74d1fe1fe204b430dd6696143ea1585c8167354d80803531b6718cb405.gz"
+},
+{
+"p": "System.Threading.ThreadPool.dll",
+"h": "4cf060dbd690174eeed7bb2b50dfdce098156b952ac48e4e4322d8d4bc3edc08",
+"s": 15696,
+"z": 9330,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4cf060dbd690174eeed7bb2b50dfdce098156b952ac48e4e4322d8d4bc3edc08.gz"
+},
+{
+"p": "System.Threading.Timer.dll",
+"h": "8df4c88cce6c1fba88fa3f6bb85faeb545b523dd29f7d2b79bbc76c1b3b44a69",
+"s": 15144,
+"z": 9176,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/8df4c88cce6c1fba88fa3f6bb85faeb545b523dd29f7d2b79bbc76c1b3b44a69.gz"
+},
+{
+"p": "System.Transactions.dll",
+"h": "14b05d4511995358f9782ef5ff95fb02fa9dd3cad96849c616ce6fc5301751ac",
+"s": 16168,
+"z": 9466,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/14b05d4511995358f9782ef5ff95fb02fa9dd3cad96849c616ce6fc5301751ac.gz"
+},
+{
+"p": "System.Transactions.Local.dll",
+"h": "22195e5e45e3abcfc858311e88a5b63ec1478db215441d2bd83792627589f85d",
+"s": 661288,
+"z": 264506,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/22195e5e45e3abcfc858311e88a5b63ec1478db215441d2bd83792627589f85d.gz"
+},
+{
+"p": "System.ValueTuple.dll",
+"h": "f820c29ce57048616f822ee7e85761817223445511c07710ff179c8b1bf2209a",
+"s": 15144,
+"z": 9230,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f820c29ce57048616f822ee7e85761817223445511c07710ff179c8b1bf2209a.gz"
+},
+{
+"p": "System.Web.dll",
+"h": "af79aac3dab75e9d951cecdb1d35be96dfda49d85f21bd6d043eb6d0f2052e35",
+"s": 15144,
+"z": 9164,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/af79aac3dab75e9d951cecdb1d35be96dfda49d85f21bd6d043eb6d0f2052e35.gz"
+},
+{
+"p": "System.Web.HttpUtility.dll",
+"h": "4b1773b5e6b7ef76479a045324f77ed3d2d84352783290fd3326077d0a515a53",
+"s": 59216,
+"z": 28350,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4b1773b5e6b7ef76479a045324f77ed3d2d84352783290fd3326077d0a515a53.gz"
+},
+{
+"p": "System.Windows.Controls.Ribbon.dll",
+"h": "47f1a4189036e609ba540c8c647cebd05568ebf155c6ee80aa3749811c182879",
+"s": 1451816,
+"z": 528450,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/47f1a4189036e609ba540c8c647cebd05568ebf155c6ee80aa3749811c182879.gz"
+},
+{
+"p": "System.Windows.dll",
+"h": "126322f5f7c4a0cfeeb25245e76c6cff40cb99638398b0447b4a433ab70e8024",
+"s": 15656,
+"z": 9324,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/126322f5f7c4a0cfeeb25245e76c6cff40cb99638398b0447b4a433ab70e8024.gz"
+},
+{
+"p": "System.Windows.Extensions.dll",
+"h": "14a9e903b3a164d0940ba423a182139dc5c8b04368ee74701b7ebe309cc2e0dc",
+"s": 116520,
+"z": 52322,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/14a9e903b3a164d0940ba423a182139dc5c8b04368ee74701b7ebe309cc2e0dc.gz"
+},
+{
+"p": "System.Windows.Forms.Design.dll",
+"h": "e5435871a82b05263c2fad381d92ce9105c273898ed2962f7af761c2580db272",
+"s": 5564240,
+"z": 1678052,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e5435871a82b05263c2fad381d92ce9105c273898ed2962f7af761c2580db272.gz"
+},
+{
+"p": "System.Windows.Forms.Design.Editors.dll",
+"h": "394b9700712ab7cad2e3165493885843924a08c8b5ff2f000dbd810d3016e88c",
+"s": 16168,
+"z": 9516,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/394b9700712ab7cad2e3165493885843924a08c8b5ff2f000dbd810d3016e88c.gz"
+},
+{
+"p": "System.Windows.Forms.dll",
+"h": "2ccacdcf5264c3e6a7eec3267272bab389191292a3dc91478f3f624aa7c2d0c6",
+"s": 13563728,
+"z": 4757661,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2ccacdcf5264c3e6a7eec3267272bab389191292a3dc91478f3f624aa7c2d0c6.gz"
+},
+{
+"p": "System.Windows.Forms.Primitives.dll",
+"h": "21de4a7b66a2866857dc1ae8d6f2871f1bacf4794c764340f05dc4346ae0dcab",
+"s": 3012392,
+"z": 970156,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/21de4a7b66a2866857dc1ae8d6f2871f1bacf4794c764340f05dc4346ae0dcab.gz"
+},
+{
+"p": "System.Windows.Input.Manipulations.dll",
+"h": "eac08c27ebb4d581e5dc9437de7a5a326e6fbaae966e9e8a3ccf2841de5e203b",
+"s": 137000,
+"z": 62814,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/eac08c27ebb4d581e5dc9437de7a5a326e6fbaae966e9e8a3ccf2841de5e203b.gz"
+},
+{
+"p": "System.Windows.Presentation.dll",
+"h": "c072e603de684c8dc94f108d35f4784ddb8ad879af4b0f3036e3698acb98c801",
+"s": 30504,
+"z": 11300,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/c072e603de684c8dc94f108d35f4784ddb8ad879af4b0f3036e3698acb98c801.gz"
+},
+{
+"p": "System.Xaml.dll",
+"h": "8ba91ef8154a1cf6ef9288c0ad53a78c4aeca254689d9a14f021b38197426f23",
+"s": 1427280,
+"z": 630883,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/8ba91ef8154a1cf6ef9288c0ad53a78c4aeca254689d9a14f021b38197426f23.gz"
+},
+{
+"p": "System.Xml.dll",
+"h": "bf102c2232ee93fbe6f7d13001b53dff3fd8b633bc68765d69ac2ca0ba82cdd4",
+"s": 23336,
+"z": 11432,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/bf102c2232ee93fbe6f7d13001b53dff3fd8b633bc68765d69ac2ca0ba82cdd4.gz"
+},
+{
+"p": "System.Xml.Linq.dll",
+"h": "17486462e25473d884f62c7de10e61bef755ca55fbcd67ad85cc64fb7b0c042c",
+"s": 15656,
+"z": 9286,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/17486462e25473d884f62c7de10e61bef755ca55fbcd67ad85cc64fb7b0c042c.gz"
+},
+{
+"p": "System.Xml.ReaderWriter.dll",
+"h": "e36eeffe651ba1f1ca796b42f8afbcd9fd249ab2293a9b8bcd6acf6ebf1f8008",
+"s": 21800,
+"z": 11167,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/e36eeffe651ba1f1ca796b42f8afbcd9fd249ab2293a9b8bcd6acf6ebf1f8008.gz"
+},
+{
+"p": "System.Xml.Serialization.dll",
+"h": "7c0d7d525fe9c2fc5b2e540952d49eb311d683957e49808e771d7af09eeb994e",
+"s": 16208,
+"z": 9348,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/7c0d7d525fe9c2fc5b2e540952d49eb311d683957e49808e771d7af09eeb994e.gz"
+},
+{
+"p": "System.Xml.XDocument.dll",
+"h": "8c807477d6d855b8e803b05f24b8448a520981d95155fff96abb2c5ca4942e08",
+"s": 15656,
+"z": 9460,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/8c807477d6d855b8e803b05f24b8448a520981d95155fff96abb2c5ca4942e08.gz"
+},
+{
+"p": "System.Xml.XmlDocument.dll",
+"h": "14e5d2920407843519e74423f3de4cf2841b163172fc6d5e20309978996203f7",
+"s": 15656,
+"z": 9423,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/14e5d2920407843519e74423f3de4cf2841b163172fc6d5e20309978996203f7.gz"
+},
+{
+"p": "System.Xml.XmlSerializer.dll",
+"h": "8e8e54010427a03b64c2626f9ef7f06538f0f5efa4ae184ccb6fc6b18c96e003",
+"s": 17704,
+"z": 9949,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/8e8e54010427a03b64c2626f9ef7f06538f0f5efa4ae184ccb6fc6b18c96e003.gz"
+},
+{
+"p": "System.Xml.XPath.dll",
+"h": "2678a6910aad1845187b3e95430aa5dc98a2e0e0910d51d3f8513b5bd25bf187",
+"s": 15656,
+"z": 9379,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2678a6910aad1845187b3e95430aa5dc98a2e0e0910d51d3f8513b5bd25bf187.gz"
+},
+{
+"p": "System.Xml.XPath.XDocument.dll",
+"h": "6036de44b6b52b959ed3aded60eeca909117e10ed54370c8aef7c98ac494206f",
+"s": 30504,
+"z": 10046,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6036de44b6b52b959ed3aded60eeca909117e10ed54370c8aef7c98ac494206f.gz"
+},
+{
+"p": "Tesseract.dll",
+"h": "99d6318b43bad0482ac947f1a7d60c3aff439a64fb98c004f92fe60d486e6eac",
+"s": 128512,
+"z": 37907,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/99d6318b43bad0482ac947f1a7d60c3aff439a64fb98c004f92fe60d486e6eac.gz"
+},
+{
+"p": "UglyToad.PdfPig.Core.dll",
+"h": "a06804bcfd61088c46cc4960c6d53c0c024b5d172533d48a01e54a2cf241cc9b",
+"s": 46080,
+"z": 20186,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/a06804bcfd61088c46cc4960c6d53c0c024b5d172533d48a01e54a2cf241cc9b.gz"
+},
+{
+"p": "UglyToad.PdfPig.dll",
+"h": "2dc86a0d0052c5a7d091280525ff8b5aede6aad956db166af69afdeff197b6e5",
+"s": 4195328,
+"z": 1391394,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/2dc86a0d0052c5a7d091280525ff8b5aede6aad956db166af69afdeff197b6e5.gz"
+},
+{
+"p": "UglyToad.PdfPig.DocumentLayoutAnalysis.dll",
+"h": "15255f9d2565ef724785f2db80ee93095eb19c29545fd8c9cc52377906b65288",
+"s": 247808,
+"z": 100222,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/15255f9d2565ef724785f2db80ee93095eb19c29545fd8c9cc52377906b65288.gz"
+},
+{
+"p": "UglyToad.PdfPig.Fonts.dll",
+"h": "639eeb8c5b144e58fc53e1e668f5f93667368648d93e43e354f3f7d99e487415",
+"s": 1082880,
+"z": 266434,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/639eeb8c5b144e58fc53e1e668f5f93667368648d93e43e354f3f7d99e487415.gz"
+},
+{
+"p": "UglyToad.PdfPig.Package.dll",
+"h": "f39555a58bf3a4bcd8f834172ac46658a4498eaf6a6104e6b92b41b8a8e3e946",
+"s": 4608,
+"z": 1611,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/f39555a58bf3a4bcd8f834172ac46658a4498eaf6a6104e6b92b41b8a8e3e946.gz"
+},
+{
+"p": "UglyToad.PdfPig.Tokenization.dll",
+"h": "4253a6652e05a68851b275e81736492b0993dde2c7cd40060c328389c0897967",
+"s": 23552,
+"z": 11646,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/4253a6652e05a68851b275e81736492b0993dde2c7cd40060c328389c0897967.gz"
+},
+{
+"p": "UglyToad.PdfPig.Tokens.dll",
+"h": "ae7be553f924771e097975e9d77c3620664c84a2df8d9312571354525d93777a",
+"s": 43520,
+"z": 19053,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ae7be553f924771e097975e9d77c3620664c84a2df8d9312571354525d93777a.gz"
+},
+{
+"p": "UIAutomationClient.dll",
+"h": "a127dc82de2e6f59327a594ff19d73802cad6ece346a89aef869c3d1fc9ea090",
+"s": 415568,
+"z": 187120,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/a127dc82de2e6f59327a594ff19d73802cad6ece346a89aef869c3d1fc9ea090.gz"
+},
+{
+"p": "UIAutomationClientSideProviders.dll",
+"h": "6c4228e438efbb099d242b1ca99f0689c4a3864fdbbb98de771b04730a3aff22",
+"s": 870224,
+"z": 399125,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/6c4228e438efbb099d242b1ca99f0689c4a3864fdbbb98de771b04730a3aff22.gz"
+},
+{
+"p": "UIAutomationProvider.dll",
+"h": "ab592cb11ea50e0893e0d2b90efc56a5c8b034cf6448b6946f64487a17a3e692",
+"s": 59216,
+"z": 21535,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/ab592cb11ea50e0893e0d2b90efc56a5c8b034cf6448b6946f64487a17a3e692.gz"
+},
+{
+"p": "UIAutomationTypes.dll",
+"h": "edb21f35aff65e92de918c9d0432a5db55f723bd4ae3c9f179c046e2e79c4a97",
+"s": 313128,
+"z": 121141,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/edb21f35aff65e92de918c9d0432a5db55f723bd4ae3c9f179c046e2e79c4a97.gz"
+},
+{
+"p": "vcruntime140_1.dll",
+"h": "a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63",
+"s": 50544,
+"z": 26461,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/a14b4a42a2c6df04d6d53a8340816023d953406f7f3d94996c7cab30c414ff63.gz"
+},
+{
+"p": "vcruntime140_cor3.dll",
+"h": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+"s": 124544,
+"z": 60276,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066.gz"
+},
+{
+"p": "vcruntime140.dll",
+"h": "eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0",
+"s": 176488,
+"z": 82740,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/eb1ee979bf02324712346e5bdbfc59c785388bc50d18cc2688aae4b0734915a0.gz"
+},
+{
+"p": "WindowsBase.dll",
+"h": "5dfe0b211f9514e16503e685031612b6e3561fd5a79e12367f3df4b6040595b1",
+"s": 2254632,
+"z": 964232,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/5dfe0b211f9514e16503e685031612b6e3561fd5a79e12367f3df4b6040595b1.gz"
+},
+{
+"p": "WindowsFormsIntegration.dll",
+"h": "3a53ef46af2bd3be7cd6e74735756d6ca28b859f8f2889bf9ad41bff768f0a82",
+"s": 210728,
+"z": 93238,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/3a53ef46af2bd3be7cd6e74735756d6ca28b859f8f2889bf9ad41bff768f0a82.gz"
+},
+{
+"p": "WinRT.Runtime.dll",
+"h": "bcf3a14e8712a90837fc5c0d8c8a24696af2bd7f74e9767597ec81ededfb23db",
+"s": 528944,
+"z": 185197,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/bcf3a14e8712a90837fc5c0d8c8a24696af2bd7f74e9767597ec81ededfb23db.gz"
+},
+{
+"p": "wpfgfx_cor3.dll",
+"h": "bada4e086903044cea0d287471ab3f2f8064616101e1a8446015727685eadb84",
+"s": 1956136,
+"z": 859244,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/windows-3.0.27/bada4e086903044cea0d287471ab3f2f8064616101e1a8446015727685eadb84.gz"
+}
+]
+}
