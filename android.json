@@ -1,0 +1,46 @@
+{
+ "code": 70,
+ "name": "1.2.70",
+ "notes": [
+  "Мелкие обновления: скачиваются только изменённые части, обычно 1–3 МБ вместо 70",
+  "При запуске Matnix сам проверяет новую версию и предлагает обновиться",
+  "Кнопка «Проверить обновления» в меню"
+ ],
+ "apk": {
+  "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/android-1.2.70/Matnix_v1.2.70.apk",
+  "size": 70662323,
+  "sha256": "a10dabdf2b731b861c76e83a5ede91b486d86e9e53b53dc5fec6eda46ab66869"
+ },
+ "patches": {
+  "69": {
+   "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/android-1.2.70/from-69.mxp",
+   "size": 2343803,
+   "sha256": "055ef8179b39066c58315909bae037cf7f4afa3b34900657a96024e665e38275"
+  },
+  "68": {
+   "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/android-1.2.70/from-68.mxp",
+   "size": 2343802,
+   "sha256": "650a59e982f8dae0c35c779482ced8b414b5b49d269e3662824d5798e8e48a81"
+  },
+  "67": {
+   "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/android-1.2.70/from-67.mxp",
+   "size": 2343805,
+   "sha256": "9fbde73077e764de9808c09cc06ec0c9084ec5f4e9bf876c52e8cacd6688b632"
+  },
+  "66": {
+   "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/android-1.2.70/from-66.mxp",
+   "size": 15943374,
+   "sha256": "4ce14d5f1be76193eb94b7263520fb58ee139bb6ffae9415408ebb9464b11ee9"
+  },
+  "65": {
+   "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/android-1.2.70/from-65.mxp",
+   "size": 15943371,
+   "sha256": "e818fe0f02b68192332e14c3a237af002ba0508a9c2f392f4afbd9ecc4c64e36"
+  },
+  "64": {
+   "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/android-1.2.70/from-64.mxp",
+   "size": 15946109,
+   "sha256": "3d4b528b38e601944c31c2bd890a2ceef59af414985f239cba43f1ee2028a517"
+  }
+ }
+}
