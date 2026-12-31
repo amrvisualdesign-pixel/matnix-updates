@@ -1,0 +1,13 @@
+{
+ "code": 6,
+ "name": "1.0.6",
+ "notes": [
+  "Первая версия: паспорта, документы, Excel, рассылка и видео в одном приложении"
+ ],
+ "apk": {
+  "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-android-1.0.6/Yakjo_Android_v1.0.6.apk",
+  "size": 97739211,
+  "sha256": "7d3368a0237b2a90d6319e5d1214143f0129484bf848f70c4a925fd9d8555407"
+ },
+ "patches": {}
+}
