@@ -1,14 +1,14 @@
 {
-"version": "4.0.6",
+"version": "4.1.7",
 "notes": [
-"Справочник: выбор получателей из контактов Telegram",
-"Рассылка с вашего личного Telegram: кнопкой или командой с телефона",
-"Обновления прямо в программе: скачиваются только изменённые файлы"
+"Паспорта с телефона по Wi-Fi: кнопка «Телефон» в разделе «Паспорта»",
+"Запись паспортов в файл контроля хориҷа с резервной копией раз в день",
+"Если файл открыт в Excel, паспорта ждут и вносятся после закрытия"
 ],
 "setup": {
-"url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.0.6/Yakjo_Setup_v4.0.6.exe",
-"size": 67846435,
-"sha256": "6736d6fed0ae08dadf7e328f251e2d59cb89f7d68903b3fe1948ab641201b649"
+"url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.1.7/Yakjo_Setup_v4.1.7.exe",
+"size": 67869032,
+"sha256": "dfe8acc565c40effa772bde066cd276a1736752c1164bf6fecddf527750c98bf"
 },
 "files": [
 {
@@ -2043,24 +2043,24 @@
 },
 {
 "p": "Yakjo.deps.json",
-"h": "fb543802cd7c5baad858354aded699e99ac820f8cbb081370ab3a6aa455993fc",
+"h": "5bc5c94c814ed3430f335906eef408c945fc6e0a97c816104f22e50ac19ce7c5",
 "s": 43415,
-"z": 3952,
-"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.0.6/fb543802cd7c5baad858354aded699e99ac820f8cbb081370ab3a6aa455993fc.gz"
+"z": 3950,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.1.7/5bc5c94c814ed3430f335906eef408c945fc6e0a97c816104f22e50ac19ce7c5.gz"
 },
 {
 "p": "Yakjo.dll",
-"h": "20f614ac5870f2533d3a0bd90c1990931dc0826d818cdad09c89f235988ba694",
-"s": 994816,
-"z": 412559,
-"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.0.6/20f614ac5870f2533d3a0bd90c1990931dc0826d818cdad09c89f235988ba694.gz"
+"h": "dff18c12ca520efbda0a982b94a8228e9c4f0737b148aeb8cd3b652e087d0ee0",
+"s": 1136128,
+"z": 450577,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.1.7/dff18c12ca520efbda0a982b94a8228e9c4f0737b148aeb8cd3b652e087d0ee0.gz"
 },
 {
 "p": "Yakjo.exe",
-"h": "3c47936a644c6c69c65536800c746300f926c1ab0128c4ce33586b4748ca4e5f",
+"h": "09973ac9754cffa1024e926551f87070f41a6295158a99fc5680505608c45368",
 "s": 180736,
-"z": 94955,
-"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.0.6/3c47936a644c6c69c65536800c746300f926c1ab0128c4ce33586b4748ca4e5f.gz"
+"z": 94953,
+"u": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-4.1.7/09973ac9754cffa1024e926551f87070f41a6295158a99fc5680505608c45368.gz"
 },
 {
 "p": "Yakjo.runtimeconfig.json",
