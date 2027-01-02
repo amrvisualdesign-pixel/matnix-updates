@@ -1,14 +1,15 @@
 {
- "code": 8,
- "name": "1.0.8",
+ "code": 19,
+ "name": "1.1.19",
  "notes": [
-  "Подпись, которую принимают все установщики",
-  "Проверено на Android 15"
+  "Вертикальная нарезка 9:16: кадр следует за лицом, двое встают друг над другом",
+  "Клипы начинаются сразу, без застывшей картинки",
+  "Понятные названия файлов вместо номеров"
  ],
  "apk": {
-  "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-android-1.0.8/Yakjo_Android_v1.0.8.apk",
-  "size": 97804702,
-  "sha256": "92003141d712393da2eef3d3454eb49766b5fca4b3bbadf9a543609f9d43d2c1"
+  "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/yakjo-android-1.1.19/Yakjo_Android_v1.1.19.apk",
+  "size": 101076458,
+  "sha256": "493e35ee02da1c135cf2566d27400634e4414f64a0c34a5851897c5e66e7da50"
  },
  "patches": {}
 }
