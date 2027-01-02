@@ -1,0 +1,16 @@
+{
+ "code": 20,
+ "name": "2.0.0",
+ "notes": [
+  "Редактор: текст, баннеры, фильтры, музыка, голос",
+  "Удаление зелёного фона у видео-баннера",
+  "Шаблоны и применение ко всем клипам",
+  "Маленькие обновления внутри программы"
+ ],
+ "apk": {
+  "url": "https://github.com/amrvisualdesign-pixel/matnix-updates/releases/download/lahzix-2.0.0/Lahzix_v2.0.0.apk",
+  "size": 47525397,
+  "sha256": "49381337fb1eae82f80cd95c8c3d64ab79f16c9b3d7c03143947c5f88b0fffda"
+ },
+ "patches": {}
+}
